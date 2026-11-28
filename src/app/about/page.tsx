@@ -2,7 +2,8 @@ import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import { BarChart3, Cpu, Gauge, Landmark, PackageCheck, ShieldCheck, Target, UserCheck } from "lucide-react";
 import { CtaBand } from "@/components/CtaBand";
-// import { Leadership } from "@/components/Leadership"; // hidden for now: "The people behind the work."
+import { Leadership } from "@/components/Leadership";
+import { team } from "@/lib/team";
 import { Principles } from "@/components/Principles";
 import { Reveal } from "@/components/ui/Reveal";
 import { unsplash } from "@/lib/site";
@@ -29,6 +30,13 @@ const focus = [
   { icon: Landmark, label: "Financial Services" },
   { icon: Cpu, label: "Enterprise Engineering" },
 ];
+
+// The About page shows these three, in this order; the rest are on /leadership.
+const featuredLeaders = [
+  "Founder & Chief Executive Officer",
+  "Head of Engineering & Delivery",
+  "Chief Financial Officer",
+].flatMap((role) => team.filter((m) => m.role === role));
 
 export default function AboutPage() {
   return (
@@ -103,9 +111,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
-
-      {/* Hidden for now ("The people behind the work."); restore by uncommenting this and the import above. */}
-      {/* <Leadership /> */}
+      <Leadership members={featuredLeaders} viewAll />
 
       <section className="relative isolate -mt-20 overflow-hidden rounded-t-[3rem] bg-navy-950 lg:-mt-28 lg:rounded-t-[6rem]">
         <div className="relative aspect-[16/9] max-h-[640px] w-full sm:aspect-[21/9]">

@@ -43,6 +43,11 @@ export function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link href="/leadership" className={link}>
+                    Leadership
+                  </Link>
+                </li>
+                <li>
                   <a href="https://www.olyxee.com/careers" target="_blank" rel="noopener noreferrer" className={link}>
                     Careers
                   </a>
