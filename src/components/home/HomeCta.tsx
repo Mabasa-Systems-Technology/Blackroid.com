@@ -9,7 +9,7 @@ export function HomeCta() {
     <section className="bg-navy-950 py-20 text-white lg:py-28">
       <div className="container-site grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
         <Reveal className="lg:col-span-7">
-          <h2 className="max-w-2xl text-headline font-light text-balance">Ready to hand over the work?</h2>
+          <h2 className="max-w-2xl text-headline font-light text-balance">Ready to transform how you operate?</h2>
           <p className="mt-6 max-w-xl text-lg text-white/75">
             Tell us the challenge. We will tell you the next step. No obligation.
           </p>

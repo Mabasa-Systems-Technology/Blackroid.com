@@ -1,9 +1,10 @@
 /**
- * Two core services: managed operational outcomes (insurance and financial services) and enterprise
- * engineering (across industries). Older service addresses redirect here (see next.config.ts).
+ * Two commercial pillars: Business Transformation (insurance and financial services) and
+ * Technology & Engineering (a capability for any industry, not a third industry).
+ * Older service addresses redirect here (see next.config.ts).
  *
- * Do not describe any of this as regulated, authorised or certified, and do not claim results or
- * client work that cannot be verified.
+ * Describe aims and the work, not results that have not been demonstrated. No certifications or
+ * regulatory authorisation may be claimed.
  */
 export type ServiceGroup = "managed" | "technology";
 
@@ -37,13 +38,13 @@ export type Service = {
 
 export const serviceGroups: Record<ServiceGroup, { title: string; intro: string; note?: string }> = {
   managed: {
-    title: "Managed Operational Outcomes",
-    intro: "We improve defined operational processes, and take on more as value is shown.",
-    note: "We begin with a focused engagement and expand as results are shown.",
+    title: "Business Transformation",
+    intro: "We transform existing organisations into AI-native enterprises.",
+    note: "Business Transformation starts with a focused engagement and expands as value is shown.",
   },
   technology: {
-    title: "Enterprise Engineering",
-    intro: "We engineer the systems your operations run on.",
+    title: "Technology & Engineering",
+    intro: "Dedicated engineering capability, without building an internal technology team.",
   },
 };
 
@@ -52,28 +53,32 @@ export const services: Service[] = [
     slug: "insurance-operations",
     number: "01",
     group: "managed",
-    title: "Insurance Operations",
+    title: "Insurance Transformation",
     industry: "Insurance",
     plain:
-      "Claims backlogs and slow administration raise cost and delay settlements. Defined operational improvements can reduce both, with your claims decisions staying with you.",
+      "Processes that were not designed for intelligence cost insurers time, margin and accuracy. We redesign how work, decisions and risk operate.",
     short:
-      "Claims backlog reduction, assessment coordination and administration efficiency for insurers and claims administrators.",
+      "Business transformation for insurers: processes, decision frameworks, risk operations and infrastructure redesigned around measurable improvement.",
     intro:
-      "We improve how claims operations run, to cut cost and turnaround time. Your systems, customer relationships and claims decisions stay with you.",
+      "We transform how insurance companies operate by redesigning business processes, decision-making frameworks, risk operations and organisational infrastructure.",
     capabilities: [
-      "Claims backlog reduction",
-      "Claims assessment coordination",
-      "Claims administration efficiency",
-      "Claims recovery process improvement",
+      "Business process redesign",
+      "Decision-making frameworks",
+      "Risk operations",
+      "Organisational infrastructure",
+      "Policyholder experience",
     ],
     image: "/images/insurance-operations.webp",
     imageAlt: "A smiling specialist standing beside a whiteboard with the word insurance written on it",
-    pitch: "Lower claims costs and faster turnaround, with decisions staying with you.",
+    pitch: "Operate more efficiently, lose less and decide with confidence.",
     offerings: [
-      { title: "Claims backlog reduction", text: "Work through the queue against clear, measurable targets." },
-      { title: "Claims assessment coordination", text: "Keep assessments moving and everyone informed." },
-      { title: "Claims administration efficiency", text: "Cut the manual effort in processing and follow-up." },
-      { title: "Claims recovery improvement", text: "Improve how recoveries are identified and pursued." },
+      {
+        title: "Operational efficiency and capacity",
+        text: "Redesign processes so more work gets done with less effort.",
+      },
+      { title: "Losses and profitability", text: "Strengthen the risk operations where value leaks." },
+      { title: "Decision accuracy", text: "Build decision frameworks that are consistent and traceable." },
+      { title: "Policyholder experience", text: "Make every interaction faster and clearer." },
     ],
     gallery: ["/images/insurance-team.webp", "/images/insurance-review.webp"],
     galleryAlt: "Colleagues reviewing a case together at a laptop",
@@ -82,31 +87,29 @@ export const services: Service[] = [
     slug: "financial-operations",
     number: "02",
     group: "managed",
-    title: "Financial Operations",
+    title: "Financial Services Transformation",
     industry: "Financial Services",
     plain:
-      "Reconciliation and exceptions consume skilled time and leave discrepancies unresolved. Defined improvements can raise accuracy and speed, with funds and approvals staying with you.",
+      "Disconnected systems and manual controls add cost and risk. We redesign the operating model around intelligent infrastructure and integrated systems.",
     short:
-      "Financial reconciliation, exception resolution and reporting workflow efficiency for lenders, fund administrators and finance providers.",
+      "Operating model transformation for financial institutions: integrated systems, redesigned processes, risk management and controls.",
     intro:
-      "We improve how financial operations run, for accuracy and speed. You keep responsibility for funds, approvals and your existing systems.",
+      "We help financial institutions transform their operating models through intelligent infrastructure, integrated systems and redesigned business processes.",
     capabilities: [
-      "Financial reconciliation",
-      "Transaction and repayment exception resolution",
-      "Financial reporting workflow efficiency",
-      "Operational processing accuracy",
+      "Operating model redesign",
+      "Intelligent infrastructure",
+      "Integrated systems",
+      "Business process redesign",
+      "Governance and operational controls",
     ],
     image: "/images/financial-operations.webp",
     imageAlt: "A finance specialist reviewing documents beside a finance review board",
-    pitch: "Fewer unresolved discrepancies, with funds and approvals staying with you.",
+    pitch: "Lower cost, tighter control and decisions you can rely on.",
     offerings: [
-      {
-        title: "Financial reconciliation",
-        text: "Match records across accounts and systems, and flag what does not agree.",
-      },
-      { title: "Transaction and repayment exceptions", text: "Work exceptions through to resolution." },
-      { title: "Reporting workflow efficiency", text: "Make reporting faster to produce and easier to rely on." },
-      { title: "Processing accuracy", text: "Reduce errors and unresolved discrepancies at source." },
+      { title: "Financial decision-making", text: "Connected, reliable information where decisions are made." },
+      { title: "Operational expenditure", text: "Remove duplicated effort and unnecessary manual work." },
+      { title: "Risk, governance and controls", text: "Build control into the way work actually happens." },
+      { title: "Accuracy and scale", text: "Grow volumes without growing overhead at the same rate." },
     ],
     gallery: ["/images/financial-operations.webp", "/images/finance-charts.webp"],
     galleryAlt: "A finance specialist reviewing documents beside a finance review board",
@@ -116,24 +119,27 @@ export const services: Service[] = [
     slug: "enterprise-engineering",
     number: "03",
     group: "technology",
-    title: "Enterprise Engineering",
-    industry: "Enterprise Engineering",
+    title: "Technology & Engineering",
+    industry: "Technology & Engineering",
     plain:
-      "Legacy systems and disconnected processes slow organisations down. Engineering, integration and modernisation turn them into measurable improvements.",
+      "Recruiting and running an internal technology team is slow and costly. We take responsibility for technical delivery as a long-term partner.",
     short:
-      "Enterprise software development, systems integration, legacy modernisation and infrastructure engineering across industries.",
-    intro: "We design, build, connect and modernise the systems businesses depend on, across industries.",
+      "Dedicated engineering teams for software, AI, data, systems integration, cloud and architecture, with ongoing support.",
+    intro:
+      "We give businesses dedicated technical and engineering capability, without requiring them to recruit, build and manage their own technology teams.",
     capabilities: [
-      "Enterprise software development",
-      "Systems integration",
-      "Legacy systems modernisation",
-      "Enterprise infrastructure engineering",
-      "Business systems development and maintenance",
-      "Custom technical project delivery",
+      "Dedicated engineering teams",
+      "Software engineering",
+      "AI engineering",
+      "Data engineering and data science",
+      "Enterprise systems integration",
+      "Cloud and technology infrastructure",
+      "Technology consulting and architecture",
+      "Ongoing engineering and operational support",
     ],
     image: "/images/enterprise-transformation.webp",
     imageAlt: "Engineers at their desks working through a system problem together",
-    related: { label: "Outsource a team", href: "/outsourced-development" },
+    related: { label: "Dedicated engineering teams", href: "/outsourced-development" },
   },
 ];
 

@@ -9,7 +9,7 @@ import { stages } from "@/lib/process";
 export const metadata = pageMetadata({
   title: "How We Work: Understand, Establish Value, Deliver, Scale",
   description:
-    "Four stages: understand, establish value, deliver, then scale into managed operations as trust and results grow.",
+    "Four stages: understand, establish value, deliver, then scale the partnership as value and trust are shown.",
   path: "/how-we-work",
 });
 
@@ -23,7 +23,7 @@ const models = [
     text: "A clearly specified outcome delivered against an agreed scope, timeline and budget.",
   },
   {
-    title: "Recurring managed operations",
+    title: "Long-term partnership",
     text: "A continuing arrangement, once results and trust have been established.",
   },
   {
@@ -47,7 +47,7 @@ const faqs = [
   },
   {
     q: "How do you price engagements?",
-    a: "Pricing depends on scope and engagement model. A focused assessment or defined-scope engagement is usually quoted as a fixed or phased price. Recurring managed operations are agreed once results are shown, on an arrangement that suits both sides.",
+    a: "Pricing depends on scope and engagement model. A focused assessment or defined-scope engagement is usually quoted as a fixed or phased price. Long-term transformation and engineering partnerships are agreed once value is shown, on an arrangement that suits both sides.",
   },
   {
     q: "How long does a typical engagement take?",

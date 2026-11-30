@@ -62,16 +62,16 @@ export const stages: Stage[] = [
     number: "04",
     title: "Scale",
     summary:
-      "Expand into recurring managed operations once performance, trust and delivery requirements have been demonstrated.",
+      "Expand the transformation or engineering partnership once performance, trust and delivery requirements have been demonstrated.",
     detail:
-      "Where the results justify it, we take on more: a wider scope, or a recurring managed operation. Responsibility is earned in steps, not requested up front.",
+      "Where the results justify it, we take on more: a wider transformation, or ongoing engineering and operational support. Responsibility is earned in steps, not requested up front.",
     activities: [
       "Review of results against agreed measures",
-      "Agreement on extended or recurring scope",
+      "Agreement on extended or ongoing scope",
       "Capacity and governance planning",
       "Ongoing performance reporting",
     ],
-    deliverables: ["Outcome review", "Proposal for extended or recurring operations"],
+    deliverables: ["Outcome review", "Proposal for the next stage of the partnership"],
     fromYou: ["Feedback on results", "Decision on expanding scope"],
   },
 ];

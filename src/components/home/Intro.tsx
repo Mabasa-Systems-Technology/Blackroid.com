@@ -3,13 +3,13 @@
 import { useEffect, useState } from "react";
 import { Reveal } from "../ui/Reveal";
 
-/** The last word cycles through what an executive gets back when the operations are handed over, each in its own colour. */
+/** The last word cycles through what transformation is meant to deliver, each in its own colour. */
 const words = [
-  { text: "time", color: "#2563eb" },
-  { text: "focus", color: "#059669" },
-  { text: "margin", color: "#7c3aed" },
+  { text: "efficiency", color: "#2563eb" },
+  { text: "margin", color: "#059669" },
+  { text: "accuracy", color: "#7c3aed" },
   { text: "control", color: "#0891b2" },
-  { text: "certainty", color: "#f97316" },
+  { text: "capacity", color: "#f97316" },
 ];
 
 export function Intro() {
@@ -27,9 +27,9 @@ export function Intro() {
       <div className="container-site">
         <Reveal>
           <p className="mx-auto max-w-4xl text-center text-headline font-light text-balance text-ink">
-            Hand over the boring operations. Get back{" "}
+            Transform how you operate. Gain{" "}
             {/* Screen readers get the plain sentence; the cycling word is decorative. */}
-            <span className="sr-only">time, focus, margin and control.</span>
+            <span className="sr-only">efficiency, margin, accuracy, control and capacity.</span>
             <span aria-hidden="true">
               <span key={word.text} className="word-swap font-normal" style={{ color: word.color }}>
                 {word.text}

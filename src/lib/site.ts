@@ -3,12 +3,13 @@ export const site = {
   legalName: "Blackroid (Pty) Ltd",
   tagline: "Complex Operations. Handled.",
   description:
-    "AI-native operational services and enterprise engineering in South Africa, for insurance, financial services and businesses across industries.",
+    "Blackroid is a Johannesburg business transformation and technology engineering company helping South African organisations become AI-native enterprises.",
   url: (
     process.env.NEXT_PUBLIC_SITE_URL ||
     (process.env.NODE_ENV === "production" ? "https://blackroid.com" : "http://localhost:3000")
   ).replace(/\/$/, ""),
   locale: "en_ZA",
+  city: "Johannesburg",
   country: "South Africa",
   publicEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@blackroid.com",
   phone: "+27712233272",

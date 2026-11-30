@@ -6,9 +6,9 @@ import { ServicesList } from "@/components/ServicesList";
 import { serviceGroups, services } from "@/lib/services";
 
 export const metadata = pageMetadata({
-  title: "Operational Services and Enterprise Engineering",
+  title: "Business Transformation, Technology and Engineering",
   description:
-    "Managed operational outcomes for insurance and financial services, plus enterprise engineering across industries. We begin with a focused engagement and expand as results are shown.",
+    "Business transformation for insurance and financial services, and dedicated technology and engineering capability for businesses in any industry.",
   path: "/services",
 });
 
@@ -34,7 +34,7 @@ export default function ServicesPage() {
             key={s.slug}
             service={s}
             label={technology.title}
-            heading="Need it built, connected or modernised? We engineer it."
+            heading="Engineering capability, without building your own team."
           />
         ))}
 

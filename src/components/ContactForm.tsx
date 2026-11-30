@@ -33,10 +33,10 @@ const required: FieldName[] = ["service", "message", "name", "email", "company",
 
 /** One-tap openers, so nobody faces a blank box. */
 const starters = [
-  "Our claims process is slow and manual.",
-  "We lose money on rejected or underpaid claims.",
-  "Reconciliation and reporting take too much time.",
-  "Our systems are old and do not talk to each other.",
+  "Our processes are slow and manual.",
+  "We are losing money to errors we could prevent.",
+  "Our systems do not work together.",
+  "We need engineering capacity without hiring a team.",
 ];
 
 const inputBase =

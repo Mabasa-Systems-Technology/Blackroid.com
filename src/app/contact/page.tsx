@@ -9,7 +9,7 @@ import { site, unsplash } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Contact: Discuss Your Operations",
   description:
-    "Talk to Blackroid about improving your claims or financial operations, or an engineering project. Tell us the challenge and we will tell you the next step.",
+    "Talk to Blackroid in Johannesburg about transforming your operations or adding engineering capability. Tell us the challenge and we will tell you the next step.",
   path: "/contact",
 });
 

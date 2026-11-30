@@ -19,7 +19,7 @@ export function Footer() {
           <div className="lg:col-span-3">
             <Logo tone="light" />
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-white/60">
-              Operational services and enterprise engineering.
+              Business transformation and technology engineering.
             </p>
           </div>
 

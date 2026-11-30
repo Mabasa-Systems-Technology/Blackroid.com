@@ -27,20 +27,20 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Blackroid | Operational Services & Enterprise Engineering",
+    default: "Blackroid | Business Transformation & Technology Engineering",
     template: "%s | Blackroid",
   },
   description: site.description,
   applicationName: site.name,
   keywords: [
-    "AI-native operational services South Africa",
-    "insurance claims operations",
-    "claims backlog reduction",
-    "financial reconciliation",
-    "financial operations services",
-    "enterprise engineering",
-    "systems integration",
-    "legacy systems modernisation",
+    "business transformation South Africa",
+    "AI-native enterprise transformation",
+    "insurance transformation",
+    "financial services transformation",
+    "technology engineering Johannesburg",
+    "dedicated engineering teams",
+    "software and data engineering",
+    "enterprise systems integration",
   ],
   alternates: { canonical: "/" },
   openGraph: {
@@ -48,12 +48,12 @@ export const metadata: Metadata = {
     locale: site.locale,
     siteName: site.name,
     url: "/", // the home page; every other page sets its own
-    title: "Blackroid | Operational Services & Enterprise Engineering",
+    title: "Blackroid | Business Transformation & Technology Engineering",
     description: site.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blackroid | Operational Services & Enterprise Engineering",
+    title: "Blackroid | Business Transformation & Technology Engineering",
     description: site.description,
   },
   robots: {
@@ -104,16 +104,16 @@ const structuredData = {
       areaServed: { "@type": "Country", name: site.country },
       audience: { "@type": "BusinessAudience", audienceType: "Established businesses, corporations and institutions" },
       knowsAbout: [
-        "Operational services",
-        "Insurance claims operations",
-        "Financial reconciliation and operations",
-        "Enterprise software development",
-        "Systems integration",
-        "Legacy systems modernisation",
+        "Business transformation",
+        "Insurance operating models",
+        "Financial services operating models",
+        "Software and AI engineering",
+        "Data engineering and data science",
+        "Enterprise systems integration",
       ],
       ...(site.publicEmail ? { email: site.publicEmail } : {}),
       telephone: site.phone,
-      address: { "@type": "PostalAddress", addressCountry: "ZA" },
+      address: { "@type": "PostalAddress", addressLocality: site.city, addressCountry: "ZA" },
       contactPoint: [
         {
           "@type": "ContactPoint",
@@ -130,7 +130,7 @@ const structuredData = {
       ...(staff.length ? { employee: staff } : {}),
       hasOfferCatalog: {
         "@type": "OfferCatalog",
-        name: "Operational services and enterprise engineering",
+        name: "Business transformation and technology engineering",
         itemListElement: services.map((s) => ({
           "@type": "Offer",
           itemOffered: {

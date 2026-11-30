@@ -7,11 +7,11 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { services } from "@/lib/services";
 import { cn } from "@/lib/cn";
 
-/** The words that complete "We help organisations ...", one per industry. */
+/** The words that complete "We help organisations ...", one per service. */
 const phrases: Record<string, string> = {
-  "insurance-operations": "improve claims operations.",
-  "financial-operations": "improve financial operations.",
-  "enterprise-engineering": "engineer and modernise systems.",
+  "insurance-operations": "transform how insurers operate.",
+  "financial-operations": "transform how finance operates.",
+  "enterprise-engineering": "build, run and scale technology.",
 };
 
 const SLIDE_SECONDS = 4;
@@ -39,7 +39,7 @@ export function ServicesShowcase() {
         onMouseEnter={() => setHovering(true)}
         onMouseLeave={() => setHovering(false)}
       >
-        <h2 className="sr-only">Industries</h2>
+        <h2 className="sr-only">What we do</h2>
 
         {/* The statement, finished by the active practice. */}
         <div aria-hidden="true" className="text-headline font-light lg:col-span-6">
@@ -103,7 +103,7 @@ export function ServicesShowcase() {
             />
           </Link>
 
-          <div className="mt-5 flex items-center gap-2" role="group" aria-label="Choose an industry">
+          <div className="mt-5 flex items-center gap-2" role="group" aria-label="Choose a service">
             {services.map((s, i) => (
               <button
                 key={s.slug}

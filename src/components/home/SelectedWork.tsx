@@ -7,34 +7,34 @@ import { SectionHeading } from "../ui/SectionHeading";
 /** Common starting points for an engagement, each leading to a pre-filled enquiry. */
 const startingPoints = [
   {
-    problem: "Claims are backing up and costs are rising.",
-    approach: "Reduce the backlog and the cost of administration.",
-    service: "Insurance Operations",
+    problem: "Insurance processes cost too much and move too slowly.",
+    approach: "Redesign processes, decisions and risk operations.",
+    service: "Insurance Transformation",
   },
   {
-    problem: "Reconciliation and exceptions take too much skilled time.",
-    approach: "Resolve them faster and more accurately.",
-    service: "Financial Operations",
+    problem: "Value is lost to inaccurate or inconsistent decisions.",
+    approach: "Build decision frameworks that are consistent and traceable.",
+    service: "Insurance Transformation",
   },
   {
-    problem: "Reporting is slow and discrepancies stay unresolved.",
-    approach: "Make the workflow faster and easier to rely on.",
-    service: "Financial Operations",
+    problem: "Financial operations are costly and hard to control.",
+    approach: "Transform the operating model around integrated systems.",
+    service: "Financial Services Transformation",
   },
   {
-    problem: "Core systems are ageing and do not share data.",
-    approach: "Modernise and integrate them without disrupting operations.",
-    service: "Enterprise Engineering",
+    problem: "Systems are disconnected and reporting cannot be relied on.",
+    approach: "Connect them so information is accurate where it is used.",
+    service: "Financial Services Transformation",
   },
   {
-    problem: "A business system needs building or maintaining.",
-    approach: "Engineer it as a clearly scoped project.",
-    service: "Enterprise Engineering",
+    problem: "You need engineering capability without hiring a team.",
+    approach: "Add a dedicated team that takes responsibility for delivery.",
+    service: "Technology & Engineering",
   },
   {
-    problem: "Processes are slow, manual and hard to measure.",
-    approach: "Digitise and redesign how the work gets done.",
-    service: "Enterprise Engineering",
+    problem: "Technology needs to be built, run and scaled.",
+    approach: "Engineer and support it as a long-term partner.",
+    service: "Technology & Engineering",
   },
 ];
 

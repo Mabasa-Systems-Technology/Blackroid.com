@@ -10,9 +10,9 @@ import { unsplash } from "@/lib/site";
 import teamsHero from "../../../public/images/dedicated-teams.webp";
 
 export const metadata = pageMetadata({
-  title: "Outsource Your Engineering Team",
+  title: "Dedicated Engineering Teams",
   description:
-    "Skip recruitment. Blackroid provides an experienced team, accountable for delivering your solution on time, from South Africa, Pakistan and the UK.",
+    "Dedicated engineering capability from a long-term technology partner that takes responsibility for delivery, without building your own technology team.",
   path: "/outsourced-development",
 });
 
@@ -85,7 +85,7 @@ export default function OutsourcedDevelopmentPage() {
       <JsonLd data={faqLd} />
       <PageHero
         title="Stop recruiting. Start delivering."
-        lead="An experienced team, accountable for your solution and your deadline."
+        lead="A long-term technology partner that takes responsibility for delivery. Not recruitment, and not staff augmentation."
         background={
           <>
             <Image

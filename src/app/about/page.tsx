@@ -11,24 +11,24 @@ import markLight from "../../../public/brand/mark-light.png";
 import aboutHero from "../../../public/images/about-hero.webp";
 
 export const metadata = pageMetadata({
-  title: "About: Operational Services and Engineering",
+  title: "About: Business Transformation and Engineering",
   description:
-    "Blackroid is an AI-native operational services and enterprise engineering company helping organisations cut cost and delay in complex operations.",
+    "Blackroid is a Johannesburg business transformation and technology engineering company helping South African organisations become AI-native enterprises.",
   path: "/about",
 });
 
 const principles = [
   { icon: Target, label: "Business outcomes before technology" },
   { icon: PackageCheck, label: "Accountable delivery" },
-  { icon: Gauge, label: "Operational efficiency and accountability" },
-  { icon: UserCheck, label: "Experienced people, supported by AI" },
+  { icon: Gauge, label: "Transformation, not tool adoption" },
+  { icon: UserCheck, label: "Intelligence built into the operating model" },
   { icon: BarChart3, label: "Reliable and measurable results" },
 ];
 
 const focus = [
   { icon: ShieldCheck, label: "Insurance" },
   { icon: Landmark, label: "Financial Services" },
-  { icon: Cpu, label: "Enterprise Engineering" },
+  { icon: Cpu, label: "Technology and engineering, across industries" },
 ];
 
 // The About page shows these three, in this order; the rest are on /leadership.
@@ -76,14 +76,17 @@ export default function AboutPage() {
               className="space-y-6 text-lg leading-relaxed text-ink-soft lg:col-span-6 lg:col-start-7"
             >
               <p>
-                Blackroid is an AI-native operational services and enterprise engineering company. We help organisations
-                improve costly, complex operations, reduce delays and scale efficiently.
+                Blackroid is a business transformation and technology engineering company based in Johannesburg. We help
+                organisations become AI-native enterprises.
               </p>
               <p>
-                We start with a defined improvement, show its value, and take on more as trust and results grow. Our
-                delivery is supported by intelligent computing infrastructure developed by Olyxee.
+                Adopting AI is not transformation. Intelligence has to become part of how an organisation operates,
+                makes decisions and creates value. Our delivery is supported by intelligent computing infrastructure
+                developed by Olyxee.
               </p>
-              <p>Every engagement runs within agreed contractual, security and data protection boundaries.</p>
+              <p>
+                We work as an execution partner, within agreed contractual, security and data protection boundaries.
+              </p>
             </Reveal>
           </div>
 
@@ -127,7 +130,7 @@ export default function AboutPage() {
             className="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"
           />
           <div className="container-site absolute inset-x-0 bottom-0 pb-10">
-            <p className="max-w-xl text-xl font-light text-white lg:text-2xl">Based in South Africa.</p>
+            <p className="max-w-xl text-xl font-light text-white lg:text-2xl">Based in Johannesburg, South Africa.</p>
           </div>
         </div>
       </section>

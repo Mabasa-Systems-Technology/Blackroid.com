@@ -8,16 +8,16 @@ import engineering from "../../public/images/enterprise-engineering.webp";
 
 /** Short labels with an icon each, so the section can be scanned in a few seconds. */
 const highlights = [
-  { icon: Code, label: "Enterprise software development" },
+  { icon: PackageCheck, label: "Dedicated engineering teams" },
+  { icon: Code, label: "Software and AI engineering" },
+  { icon: RefreshCw, label: "Data engineering and science" },
   { icon: Plug, label: "Systems integration" },
-  { icon: RefreshCw, label: "Legacy modernisation" },
-  { icon: Server, label: "Infrastructure engineering" },
-  { icon: Wrench, label: "Business systems maintenance" },
-  { icon: PackageCheck, label: "Custom project delivery" },
+  { icon: Server, label: "Cloud and infrastructure" },
+  { icon: Wrench, label: "Architecture and ongoing support" },
 ];
 
 /**
- * Enterprise Engineering, laid out on its own: a selling heading, six icon tiles
+ * Technology & Engineering, laid out on its own: a selling heading, six icon tiles
  * and two photographs, instead of the accordion used for the managed services.
  */
 export function EnterpriseSection({ service, label, heading }: { service: Service; label: string; heading: string }) {
