@@ -3,7 +3,7 @@
  *
  * `feedback` must be the client's own words, approved by them for publication.
  * A testimonial is shown only when `approved` is true and the quote, name and role are all filled in.
- * All entries below are currently switched on (approved: true) as placeholders; set to false to hide one.
+ * Placeholder feedback is disabled until the client supplies and approves their own words.
  *
  * PLACEHOLDER: every quote below is temporary text written to show how the rotating feedback looks.
  * It has been rewritten to match Blackroid's positioning, but it is still NOT anyone's own words.
@@ -42,7 +42,7 @@ export const clients: Client[] = [
     name: "Olyxee",
     logo: { src: "/clients/olyxee.png", width: 127, height: 128, heightClass: "h-10" },
     feedback: {
-      approved: true,
+      approved: false,
       quote: "They understood the business problem first, then delivered the solution to it.",
       person: "Alisha Fatima",
       role: "VP of Engineering",
@@ -53,7 +53,7 @@ export const clients: Client[] = [
     name: "FreightShift International Logistics",
     logo: { src: "/clients/freightshift.png", width: 836, height: 128, heightClass: "h-8" },
     feedback: {
-      approved: true,
+      approved: false,
       quote: "They looked at how our operation actually runs, not only the software around it.",
       person: "Jack Maluleke",
       role: "CEO and Founder",
@@ -64,7 +64,7 @@ export const clients: Client[] = [
     name: "TechXM",
     logo: { src: "/clients/techxm.png", width: 317, height: 128, heightClass: "h-9" },
     feedback: {
-      approved: true,
+      approved: false,
       quote: "Specialist depth when we needed it, without adding permanent headcount.",
       person: "Brian Motsweni",
       role: "CTO",

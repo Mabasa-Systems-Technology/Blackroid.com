@@ -16,9 +16,9 @@ export const stages: Stage[] = [
     detail:
       "We start with how the work is done today and what it costs: the delays, the manual effort and the impact on the business.",
     activities: [
-      "Process walkthroughs and stakeholder conversations",
-      "Review of volumes, turnaround times and costs",
-      "Identification of constraints, risks and dependencies",
+      "Review of the operating model, processes and decision responsibilities",
+      "Baseline of costs, losses, accuracy, capacity and service experience",
+      "Assessment of systems, infrastructure, controls and dependencies",
       "Agreement on what needs to improve",
     ],
     deliverables: ["Summary of findings", "Operational challenge and business impact", "Initial options"],
@@ -31,8 +31,8 @@ export const stages: Stage[] = [
     detail:
       "Before anything scales, we agree what will be measured and what it is worth. We start small, with a scope and a price to match.",
     activities: [
-      "Definition of measurable improvements",
-      "Focused assessment or pilot engagement",
+      "Definition of measurable economic and operational improvements",
+      "Design of the target operating model or engineering delivery scope",
       "Agreement on scope, boundaries and approvals",
       "Commercial terms and success measures",
     ],
@@ -50,9 +50,9 @@ export const stages: Stage[] = [
     detail:
       "We deliver in visible stages, within the access, data protection and approval limits agreed with you. You see results as they arrive.",
     activities: [
-      "Delivery against the agreed scope and targets",
+      "Implementation of redesigned processes, decision frameworks and systems",
       "Work within agreed security, data protection and approval boundaries",
-      "Regular progress and performance reporting",
+      "Engineering delivery and progress reporting against agreed measures",
       "Handover and documentation",
     ],
     deliverables: ["Delivered improvements", "Performance against agreed measures", "Documentation and handover"],

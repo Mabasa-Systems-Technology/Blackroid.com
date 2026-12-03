@@ -12,13 +12,13 @@ const principles = [
   },
   {
     color: "#143424",
-    title: "Keep it simple",
-    text: "Simple systems are easier to run, secure and change.",
+    title: "Build intelligence into operations",
+    text: "Processes, decisions and systems change together as part of the operating model.",
   },
   {
     color: "#8CA4BC",
     title: "Measure what matters",
-    text: "Success is time saved and errors reduced, not features shipped.",
+    text: "Track cost, accuracy, capacity and control against an agreed baseline.",
   },
 ];
 

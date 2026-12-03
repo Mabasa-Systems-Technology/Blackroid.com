@@ -6,16 +6,16 @@ import { Reveal } from "@/components/ui/Reveal";
 import { site, unsplash } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Request a team proposal",
+  title: "Request an Engineering Proposal",
   description:
-    "Tell Blackroid what capability you need to add and for how long. We will propose the team, the structure and the terms.",
+    "Discuss the technology you need to build, operate or scale. Blackroid will propose an engineering scope, delivery responsibilities and commercial terms.",
   path: "/outsourced-development/proposal",
 });
 
 const next = [
-  { title: "We read your request", text: "We look at the capability, duration and context." },
+  { title: "We read your request", text: "We review your objectives, systems and support needs." },
   { title: "We talk", text: "A short call to confirm the details." },
-  { title: "You get a proposal", text: "The team, the structure and the terms." },
+  { title: "You get a proposal", text: "Scope, technical responsibilities, milestones and terms." },
 ];
 
 export default function ProposalPage() {

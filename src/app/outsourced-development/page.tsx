@@ -10,16 +10,16 @@ import { unsplash } from "@/lib/site";
 import teamsHero from "../../../public/images/dedicated-teams.webp";
 
 export const metadata = pageMetadata({
-  title: "Dedicated Engineering Teams",
+  title: "Engineering Team Outsourcing: Dedicated Delivery Partner",
   description:
-    "Dedicated engineering capability from a long-term technology partner that takes responsibility for delivery, without building your own technology team.",
+    "Build, operate and scale technology with Blackroid, a Johannesburg engineering partner for software, AI, data, integration, cloud and ongoing support.",
   path: "/outsourced-development",
 });
 
 const pains = [
-  { icon: Hourglass, title: "Recruitment takes months." },
-  { icon: UserX, title: "Engineers who do not perform." },
-  { icon: CalendarX, title: "Deadlines that keep slipping." },
+  { icon: Hourglass, title: "Delivery exceeds internal capacity." },
+  { icon: UserX, title: "Technical ownership is unclear." },
+  { icon: CalendarX, title: "Systems are hard to operate and scale." },
 ];
 
 const hubs = [
@@ -49,26 +49,26 @@ const hubs = [
 const benefits = [
   {
     icon: Users,
-    title: "A complete team",
-    text: "Engineers, architects, testers and a delivery lead, working as one.",
+    title: "Dedicated capability",
+    text: "Software, AI, data, integration and cloud engineering scoped to your needs.",
   },
-  { icon: CalendarCheck, title: "Delivery on time", text: "A plan, milestones and regular reporting." },
-  { icon: UserCheck, title: "One accountable lead", text: "A single point of contact for the outcome." },
-  { icon: Clock, title: "No recruitment", text: "No hiring, onboarding or management overhead." },
+  { icon: CalendarCheck, title: "Accountable delivery", text: "Agreed milestones, acceptance criteria and regular reporting." },
+  { icon: UserCheck, title: "Technical ownership", text: "Architecture, implementation and operational support under one partner." },
+  { icon: Clock, title: "Long-term support", text: "Build, operate and scale without establishing an internal team." },
 ];
 
 const faqs = [
   {
-    q: "Do we have to manage the engineers?",
-    a: "No. A Blackroid delivery lead runs the team. You set priorities and approve the work.",
+    q: "Who is responsible for technical delivery?",
+    a: "Blackroid manages the dedicated engineering team and takes responsibility for the agreed technical scope. You retain business priorities, governance and approval of the work.",
   },
   {
-    q: "What if the team underperforms?",
-    a: "Progress is reviewed against agreed milestones, and the team is adjusted when needed.",
+    q: "Does the partnership include ongoing support?",
+    a: "The scope can cover software and AI engineering, data engineering and data science, enterprise integration, cloud infrastructure, architecture and ongoing operational support. Responsibilities and service expectations are agreed before work begins.",
   },
   {
     q: "How is it priced?",
-    a: "After a short call we propose the team, the plan and the terms.",
+    a: "We assess your delivery objectives, systems and support needs, then propose the scope, team, milestones and commercial terms.",
   },
 ];
 
@@ -85,7 +85,7 @@ export default function OutsourcedDevelopmentPage() {
       <JsonLd data={faqLd} />
       <PageHero
         title="Stop recruiting. Start delivering."
-        lead="A long-term technology partner that takes responsibility for delivery. Not recruitment, and not staff augmentation."
+        lead="Dedicated technology and engineering capability across industries. We take responsibility for agreed delivery so you can build, operate and scale without managing an internal technology team."
         background={
           <>
             <Image
@@ -103,7 +103,7 @@ export default function OutsourcedDevelopmentPage() {
       >
         <div className="mt-12">
           <ButtonLink href={enquiry} variant="light">
-            Get a team proposal
+            Discuss engineering delivery
           </ButtonLink>
         </div>
       </PageHero>
@@ -129,7 +129,7 @@ export default function OutsourcedDevelopmentPage() {
           </ul>
           <Reveal delay={0.2}>
             <p className="mt-14 max-w-3xl text-title font-light text-balance text-accent">
-              Outsource the whole team instead. We build it, run it and answer for the result.
+              Entrust technical delivery to a long-term partner, from architecture and engineering to ongoing operations.
             </p>
           </Reveal>
         </div>
@@ -167,10 +167,10 @@ export default function OutsourcedDevelopmentPage() {
         <div className="container-site py-24 lg:py-32">
           <Reveal className="max-w-3xl">
             <h2 className="text-headline font-light text-balance">
-              Tell us what you need built. We will propose the team and the timeline.
+              Tell us what you need to build, operate or scale. We will propose the delivery approach.
             </h2>
             <ButtonLink href={enquiry} variant="light" className="mt-10">
-              Get a team proposal
+              Discuss engineering delivery
             </ButtonLink>
           </Reveal>
         </div>
@@ -229,7 +229,7 @@ export default function OutsourcedDevelopmentPage() {
         </div>
       </section>
 
-      <CtaBand title="Ready to stop recruiting?" cta="Get a team proposal" href={enquiry} />
+      <CtaBand title="Ready to build, operate and scale?" body="Define the technical responsibilities you need a long-term partner to own." cta="Discuss engineering delivery" href={enquiry} />
     </>
   );
 }

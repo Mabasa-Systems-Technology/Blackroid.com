@@ -23,6 +23,7 @@ const nextConfig: NextConfig = {
     // Older service addresses land on the matching area (an empty target means the services page).
     const hub = "enterprise-engineering";
     const moved: Array<[string, string]> = [
+      ["financial-operations", ""],
       ["technology-consulting", ""],
       ["strategy-and-advisory", ""],
       ["operations-and-performance", ""],
@@ -42,7 +43,7 @@ const nextConfig: NextConfig = {
     const pages = [
       { source: "/careers", destination: "https://www.olyxee.com/careers", permanent: false },
       { source: "/login", destination: portal, permanent: false },
-      { source: "/industries", destination: "/outsourced-development", permanent: true },
+      { source: "/industries", destination: "/services", permanent: true },
       { source: "/business-review", destination: "/outsourced-development", permanent: true },
     ];
     return pages.concat(

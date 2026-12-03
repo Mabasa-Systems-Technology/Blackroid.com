@@ -128,8 +128,8 @@ export default function FreightShiftStoryPage() {
           partners while supporting future growth along the China–South Africa trade corridor.
         </p>
         <p>
-          The broader ambition is straightforward: reduce operational complexity without compromising the flexibility
-          international logistics demands.
+          These are areas for potential improvement, not measured client results. This engineering context sits
+          within Blackroid&apos;s engineering offering, alongside its transformation focus on insurance.
         </p>
       </Section>
 

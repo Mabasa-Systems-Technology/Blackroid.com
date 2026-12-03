@@ -27,7 +27,7 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Blackroid | Business Transformation & Technology Engineering",
+    default: "Blackroid | Insurance Transformation & Engineering Team Outsourcing",
     template: "%s | Blackroid",
   },
   description: site.description,
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     "business transformation South Africa",
     "AI-native enterprise transformation",
     "insurance transformation",
-    "financial services transformation",
+    "engineering team outsourcing South Africa",
     "technology engineering Johannesburg",
     "dedicated engineering teams",
     "software and data engineering",
@@ -48,12 +48,12 @@ export const metadata: Metadata = {
     locale: site.locale,
     siteName: site.name,
     url: "/", // the home page; every other page sets its own
-    title: "Blackroid | Business Transformation & Technology Engineering",
+    title: "Blackroid | Insurance Transformation & Engineering Team Outsourcing",
     description: site.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blackroid | Business Transformation & Technology Engineering",
+    title: "Blackroid | Insurance Transformation & Engineering Team Outsourcing",
     description: site.description,
   },
   robots: {
@@ -106,7 +106,7 @@ const structuredData = {
       knowsAbout: [
         "Business transformation",
         "Insurance operating models",
-        "Financial services operating models",
+        "Engineering team outsourcing",
         "Software and AI engineering",
         "Data engineering and data science",
         "Enterprise systems integration",
@@ -130,7 +130,7 @@ const structuredData = {
       ...(staff.length ? { employee: staff } : {}),
       hasOfferCatalog: {
         "@type": "OfferCatalog",
-        name: "Business transformation and technology engineering",
+        name: "Insurance Transformation and Engineering Team Outsourcing",
         itemListElement: services.map((s) => ({
           "@type": "Offer",
           itemOffered: {

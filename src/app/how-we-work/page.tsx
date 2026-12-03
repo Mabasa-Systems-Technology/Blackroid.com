@@ -9,7 +9,7 @@ import { stages } from "@/lib/process";
 export const metadata = pageMetadata({
   title: "How We Work: Understand, Establish Value, Deliver, Scale",
   description:
-    "Four stages: understand, establish value, deliver, then scale the partnership as value and trust are shown.",
+    "From operating model assessment to implementation and ongoing engineering: Blackroid scopes delivery, agrees business measures and scales as value is demonstrated.",
   path: "/how-we-work",
 });
 
@@ -24,7 +24,7 @@ const models = [
   },
   {
     title: "Long-term partnership",
-    text: "A continuing arrangement, once results and trust have been established.",
+    text: "Ongoing transformation or engineering delivery, with agreed ownership, support and performance measures.",
   },
   {
     title: "Engineering project",

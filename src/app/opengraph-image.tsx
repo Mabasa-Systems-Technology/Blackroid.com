@@ -31,7 +31,7 @@ export default async function OpengraphImage() {
           Complex Operations. Handled.
         </div>
         <div style={{ marginTop: 32, fontSize: 26, color: "rgba(255,255,255,0.7)" }}>
-          Business Transformation · Technology & Engineering
+          Insurance Transformation · Engineering Team Outsourcing
         </div>
       </div>
     </div>,

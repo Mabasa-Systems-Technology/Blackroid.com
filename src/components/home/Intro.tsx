@@ -27,7 +27,7 @@ export function Intro() {
       <div className="container-site">
         <Reveal>
           <p className="mx-auto max-w-4xl text-center text-headline font-light text-balance text-ink">
-            Transform how you operate. Gain{" "}
+            AI-native insurance. Built for{" "}
             {/* Screen readers get the plain sentence; the cycling word is decorative. */}
             <span className="sr-only">efficiency, margin, accuracy, control and capacity.</span>
             <span aria-hidden="true">

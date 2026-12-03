@@ -19,7 +19,8 @@ export function Footer() {
           <div className="lg:col-span-3">
             <Logo tone="light" />
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-white/60">
-              Business transformation and technology engineering.
+              Insurance Transformation and Engineering Team Outsourcing. Based in Johannesburg,
+              focused on South African businesses.
             </p>
           </div>
 

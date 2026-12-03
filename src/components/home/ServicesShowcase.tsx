@@ -10,7 +10,6 @@ import { cn } from "@/lib/cn";
 /** The words that complete "We help organisations ...", one per service. */
 const phrases: Record<string, string> = {
   "insurance-operations": "transform how insurers operate.",
-  "financial-operations": "transform how finance operates.",
   "enterprise-engineering": "build, run and scale technology.",
 };
 

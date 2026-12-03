@@ -12,7 +12,7 @@ import brian from "../../../../public/images/stories/techxm-brian.webp";
 export const metadata = pageMetadata({
   title: story.title,
   description:
-    "How specialist engineering from Blackroid helps TechXM take on more complex projects without growing its permanent cost base.",
+    "An engineering partnership approach for TechXM: scoped technical delivery and specialist capability for more complex projects.",
   path: story.href,
   type: "article",
 });
@@ -23,7 +23,7 @@ export default function TechXmStoryPage() {
       <JsonLd
         data={storyJsonLd(
           story,
-          "How specialist engineering from Blackroid helps TechXM take on more complex projects without growing its permanent cost base.",
+          "An engineering partnership approach for TechXM: scoped technical delivery and specialist capability for more complex projects.",
         )}
       />
       <header className="bg-white pt-36 pb-12 lg:pt-44 lg:pb-16">
@@ -95,7 +95,7 @@ export default function TechXmStoryPage() {
         </p>
         <p>
           TechXM maintains its client relationships and core development operations, while Blackroid contributes
-          targeted expertise where needed.
+          engineering delivery within an agreed scope, with clear technical responsibilities and acceptance criteria.
         </p>
         <p>
           The commercial value is clear: the ability to pursue more complex work, address specialist engineering
@@ -109,8 +109,8 @@ export default function TechXmStoryPage() {
           expanding its permanent cost base at the same rate.
         </p>
         <p>
-          For Blackroid, it demonstrates how specialist engineering partnerships can help established technology teams
-          extend their capabilities while maintaining ownership of their clients and delivery.
+          This describes the intended value of the engineering partnership, rather than a measured client result.
+          Blackroid takes responsibility for agreed technical work while TechXM retains its client relationships.
         </p>
       </Section>
 

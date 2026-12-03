@@ -1,6 +1,6 @@
 /**
- * Two commercial pillars: Business Transformation (insurance and financial services) and
- * Technology & Engineering (a capability for any industry, not a third industry).
+ * Two offerings: Insurance Transformation and Engineering Team Outsourcing.
+ * Insurance is the transformation focus; engineering teams work across industries.
  * Older service addresses redirect here (see next.config.ts).
  *
  * Describe aims and the work, not results that have not been demonstrated. No certifications or
@@ -38,12 +38,12 @@ export type Service = {
 
 export const serviceGroups: Record<ServiceGroup, { title: string; intro: string; note?: string }> = {
   managed: {
-    title: "Business Transformation",
-    intro: "We transform existing organisations into AI-native enterprises.",
-    note: "Business Transformation starts with a focused engagement and expands as value is shown.",
+    title: "Insurance Transformation",
+    intro: "Operating model redesign and intelligent infrastructure to transform organisations into AI-native enterprises.",
+    note: "Insurance Transformation: we help South African insurers redesign operating models, embed intelligence into decisions and processes, and measure progress against agreed business outcomes.",
   },
   technology: {
-    title: "Technology & Engineering",
+    title: "Engineering Team Outsourcing",
     intro: "Dedicated engineering capability, without building an internal technology team.",
   },
 };
@@ -60,73 +60,41 @@ export const services: Service[] = [
     short:
       "Business transformation for insurers: processes, decision frameworks, risk operations and infrastructure redesigned around measurable improvement.",
     intro:
-      "We transform how insurance companies operate by redesigning business processes, decision-making frameworks, risk operations and organisational infrastructure.",
+      "We help South African insurers become AI-native enterprises. We redesign processes, decision frameworks, risk operations and infrastructure to target lower losses, stronger profitability, greater capacity and a better policyholder experience.",
     capabilities: [
-      "Business process redesign",
-      "Decision-making frameworks",
-      "Risk operations",
-      "Organisational infrastructure",
-      "Policyholder experience",
+      "Business process redesign for operational efficiency and capacity",
+      "Decision frameworks for accuracy, consistency and oversight",
+      "Risk operations focused on reducing financial losses",
+      "Intelligent infrastructure that supports profitable operations",
+      "Policyholder journeys designed for clear, reliable service",
     ],
     image: "/images/insurance-operations.webp",
     imageAlt: "A smiling specialist standing beside a whiteboard with the word insurance written on it",
-    pitch: "Operate more efficiently, lose less and decide with confidence.",
+    pitch: "Transform the operating model around efficiency, profitability and policyholders.",
     offerings: [
       {
         title: "Operational efficiency and capacity",
         text: "Redesign processes so more work gets done with less effort.",
       },
-      { title: "Losses and profitability", text: "Strengthen the risk operations where value leaks." },
+      { title: "Losses and profitability", text: "Strengthen risk operations to target preventable losses and protect margins." },
       { title: "Decision accuracy", text: "Build decision frameworks that are consistent and traceable." },
-      { title: "Policyholder experience", text: "Make every interaction faster and clearer." },
+      { title: "Policyholder experience", text: "Redesign service journeys for timely, clear and consistent interactions." },
     ],
     gallery: ["/images/insurance-team.webp", "/images/insurance-review.webp"],
     galleryAlt: "Colleagues reviewing a case together at a laptop",
   },
   {
-    slug: "financial-operations",
-    number: "02",
-    group: "managed",
-    title: "Financial Services Transformation",
-    industry: "Financial Services",
-    plain:
-      "Disconnected systems and manual controls add cost and risk. We redesign the operating model around intelligent infrastructure and integrated systems.",
-    short:
-      "Operating model transformation for financial institutions: integrated systems, redesigned processes, risk management and controls.",
-    intro:
-      "We help financial institutions transform their operating models through intelligent infrastructure, integrated systems and redesigned business processes.",
-    capabilities: [
-      "Operating model redesign",
-      "Intelligent infrastructure",
-      "Integrated systems",
-      "Business process redesign",
-      "Governance and operational controls",
-    ],
-    image: "/images/financial-operations.webp",
-    imageAlt: "A finance specialist reviewing documents beside a finance review board",
-    pitch: "Lower cost, tighter control and decisions you can rely on.",
-    offerings: [
-      { title: "Financial decision-making", text: "Connected, reliable information where decisions are made." },
-      { title: "Operational expenditure", text: "Remove duplicated effort and unnecessary manual work." },
-      { title: "Risk, governance and controls", text: "Build control into the way work actually happens." },
-      { title: "Accuracy and scale", text: "Grow volumes without growing overhead at the same rate." },
-    ],
-    gallery: ["/images/financial-operations.webp", "/images/finance-charts.webp"],
-    galleryAlt: "A finance specialist reviewing documents beside a finance review board",
-    galleryPortrait: true,
-  },
-  {
     slug: "enterprise-engineering",
-    number: "03",
+    number: "02",
     group: "technology",
-    title: "Technology & Engineering",
-    industry: "Technology & Engineering",
+    title: "Engineering Team Outsourcing",
+    industry: "Across industries",
     plain:
-      "Recruiting and running an internal technology team is slow and costly. We take responsibility for technical delivery as a long-term partner.",
+      "Build, operate and scale technology without establishing an internal team. We take responsibility for agreed technical delivery and ongoing support.",
     short:
       "Dedicated engineering teams for software, AI, data, systems integration, cloud and architecture, with ongoing support.",
     intro:
-      "We give businesses dedicated technical and engineering capability, without requiring them to recruit, build and manage their own technology teams.",
+      "Our Engineering Team Outsourcing offering provides dedicated capability across industries, without the overhead of recruiting and managing an internal technology team. As a long-term delivery partner, we take responsibility for agreed architecture, implementation and ongoing engineering and operational support.",
     capabilities: [
       "Dedicated engineering teams",
       "Software engineering",

@@ -30,6 +30,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: service.short,
       url: `/services/${service.slug}`,
     },
+    twitter: {
+      card: "summary_large_image",
+      title: `${service.title} | Blackroid`,
+      description: service.short,
+    },
   };
 }
 

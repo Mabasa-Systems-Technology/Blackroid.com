@@ -11,11 +11,12 @@ export function HomeCta() {
         <Reveal className="lg:col-span-7">
           <h2 className="max-w-2xl text-headline font-light text-balance">Ready to transform how you operate?</h2>
           <p className="mt-6 max-w-xl text-lg text-white/75">
-            Tell us the challenge. We will tell you the next step. No obligation.
+            Insurance Transformation to reshape how insurers operate. Engineering Team Outsourcing to build, operate and
+            scale what your business needs. Start with the outcome you want to improve.
           </p>
           <div className="mt-10">
             <ButtonLink href="/contact" variant="light">
-              Discuss Your Operations
+              Discuss Your Priorities
             </ButtonLink>
           </div>
         </Reveal>

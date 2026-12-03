@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "Leadership",
-  description: "The leadership team at Blackroid, accountable for business transformation and technology engineering.",
+  description: "The leadership team at Blackroid, accountable for insurance transformation and engineering team outsourcing.",
   path: "/leadership",
 });
 

@@ -47,7 +47,7 @@ const prompts: Record<string, { label: string; placeholder: string }> = {
 };
 const defaultPrompt = {
   label: "What are you trying to achieve?",
-  placeholder: "Describe the objective and we will help shape the team.",
+  placeholder: "Describe the business objective, technical responsibilities and support you need.",
 };
 
 const input =
@@ -330,7 +330,7 @@ export function ProposalForm() {
         className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-[3px] bg-accent px-6 text-[0.9375rem] font-medium text-white transition-colors duration-300 hover:bg-accent-deep disabled:opacity-60"
       >
         {sending ? <Loader2 aria-hidden="true" className="size-4 animate-spin" /> : null}
-        {sending ? "Sending" : "Request a team proposal"}
+        {sending ? "Sending" : "Request an engineering proposal"}
       </button>
     </form>
   );

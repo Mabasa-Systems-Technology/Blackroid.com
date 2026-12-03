@@ -3,7 +3,7 @@ export const site = {
   legalName: "Blackroid (Pty) Ltd",
   tagline: "Complex Operations. Handled.",
   description:
-    "Blackroid is a Johannesburg business transformation and technology engineering company helping South African organisations become AI-native enterprises.",
+    "Blackroid transforms insurance operations and provides outsourced engineering teams to build, operate and scale technology. Based in Johannesburg, South Africa.",
   url: (
     process.env.NEXT_PUBLIC_SITE_URL ||
     (process.env.NODE_ENV === "production" ? "https://blackroid.com" : "http://localhost:3000")
@@ -29,7 +29,7 @@ export const navigation = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Services", href: "/services" },
-  { label: "Outsource", href: "/outsourced-development" },
+  { label: "Engineering", href: "/outsourced-development" },
   { label: "Contact", href: "/contact" },
 ] as const;
 

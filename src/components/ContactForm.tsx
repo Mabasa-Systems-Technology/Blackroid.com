@@ -415,7 +415,7 @@ export function ContactForm({ initialService, publicEmail }: { initialService?: 
                     name="message"
                     rows={5}
                     maxLength={5000}
-                    placeholder="e.g. Our order, warehouse and finance systems do not share data, and monthly reporting takes days."
+                    placeholder="e.g. Our insurance systems do not share data, or we need an engineering partner to build and support our technology."
                     value={values.message}
                     onChange={(e) => update("message", e.target.value)}
                     onBlur={() => blur("message")}

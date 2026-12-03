@@ -6,9 +6,9 @@ import { ServicesList } from "@/components/ServicesList";
 import { serviceGroups, services } from "@/lib/services";
 
 export const metadata = pageMetadata({
-  title: "Business Transformation, Technology and Engineering",
+  title: "Insurance Transformation & Engineering Team Outsourcing",
   description:
-    "Business transformation for insurance and financial services, and dedicated technology and engineering capability for businesses in any industry.",
+    "Insurance transformation and engineering team outsourcing. Blackroid helps insurers become AI-native and provides accountable engineering delivery across industries.",
   path: "/services",
 });
 

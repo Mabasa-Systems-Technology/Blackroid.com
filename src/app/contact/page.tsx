@@ -7,9 +7,9 @@ import { Reveal } from "@/components/ui/Reveal";
 import { site, unsplash } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Contact: Discuss Your Operations",
+  title: "Contact: Insurance Transformation and Engineering Teams",
   description:
-    "Talk to Blackroid in Johannesburg about transforming your operations or adding engineering capability. Tell us the challenge and we will tell you the next step.",
+    "Discuss insurance transformation or engineering team outsourcing with Blackroid in Johannesburg. Start with your operating priorities and delivery objectives.",
   path: "/contact",
 });
 

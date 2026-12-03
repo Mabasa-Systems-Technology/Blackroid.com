@@ -11,9 +11,9 @@ import markLight from "../../../public/brand/mark-light.png";
 import aboutHero from "../../../public/images/about-hero.webp";
 
 export const metadata = pageMetadata({
-  title: "About: Business Transformation and Engineering",
+  title: "About: Insurance Transformation and Engineering Team Outsourcing",
   description:
-    "Blackroid is a Johannesburg business transformation and technology engineering company helping South African organisations become AI-native enterprises.",
+    "Blackroid focuses on insurance transformation and engineering team outsourcing, helping South African insurers become AI-native and businesses scale technical delivery.",
   path: "/about",
 });
 
@@ -22,13 +22,13 @@ const principles = [
   { icon: PackageCheck, label: "Accountable delivery" },
   { icon: Gauge, label: "Transformation, not tool adoption" },
   { icon: UserCheck, label: "Intelligence built into the operating model" },
-  { icon: BarChart3, label: "Reliable and measurable results" },
+  { icon: BarChart3, label: "Progress measured against agreed outcomes" },
 ];
 
 const focus = [
-  { icon: ShieldCheck, label: "Insurance" },
-  { icon: Landmark, label: "Financial Services" },
-  { icon: Cpu, label: "Technology and engineering, across industries" },
+  { icon: ShieldCheck, label: "Transformation focus: Insurance" },
+  { icon: Landmark, label: "Operating models, risk and policyholder experience" },
+  { icon: Cpu, label: "Engineering Team Outsourcing across industries" },
 ];
 
 // The About page shows these three, in this order; the rest are on /leadership.
@@ -77,15 +77,18 @@ export default function AboutPage() {
             >
               <p>
                 Blackroid is a business transformation and technology engineering company based in Johannesburg. We help
-                organisations become AI-native enterprises.
+                South African insurers become AI-native enterprises and provide outsourced engineering teams for
+                accountable technical delivery across industries.
               </p>
               <p>
                 Adopting AI is not transformation. Intelligence has to become part of how an organisation operates,
-                makes decisions and creates value. Our delivery is supported by intelligent computing infrastructure
-                developed by Olyxee.
+                makes decisions and creates value. We redesign processes, decision frameworks and infrastructure
+                around measurable economic and operational improvements.
               </p>
               <p>
-                We work as an execution partner, within agreed contractual, security and data protection boundaries.
+                Our two offerings are Insurance Transformation and Engineering Team Outsourcing. We transform
+                insurance operations and provide dedicated engineering across industries. As a long-term
+                partner, we take responsibility for agreed delivery, from architecture and implementation to ongoing support.
               </p>
             </Reveal>
           </div>

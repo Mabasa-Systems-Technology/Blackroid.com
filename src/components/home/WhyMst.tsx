@@ -3,16 +3,16 @@ import { Reveal } from "../ui/Reveal";
 import { SectionHeading } from "../ui/SectionHeading";
 
 export const benefits = [
-  { icon: Gauge, title: "Lower cost", text: "Less spend on complex, manual processes." },
-  { icon: Timer, title: "Faster turnaround", text: "Work moves through instead of queuing." },
-  { icon: Target, title: "Measurable results", text: "Targets agreed up front, then tracked." },
+  { icon: Gauge, title: "Economic value", text: "Target lower operating costs, fewer losses and stronger margins." },
+  { icon: Timer, title: "Operational capacity", text: "Redesign work and decisions to improve accuracy and throughput." },
+  { icon: Target, title: "Measurable progress", text: "Agree a baseline and targets, then track delivery against them." },
 ];
 
 export function WhyMst() {
   return (
     <section className="bg-white py-24 lg:py-36">
       <div className="container-site">
-        <SectionHeading title="What you gain." />
+        <SectionHeading title="Outcomes we work towards." />
 
         <ol className="mt-14 grid border-t border-ink sm:grid-cols-3 lg:mt-20">
           {benefits.map((b, i) => (

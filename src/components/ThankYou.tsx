@@ -12,9 +12,9 @@ const copy = {
     secondary: { label: "Our expertise", href: "/services" },
   },
   proposal: {
-    line: "We'll come back with the team, the structure and the terms.",
+    line: "We'll review your delivery objectives and discuss scope, responsibilities and next steps.",
     primary: { label: "Back to home", href: "/" },
-    secondary: { label: "Back to outsourcing", href: "/outsourced-development" },
+    secondary: { label: "Engineering Team Outsourcing", href: "/outsourced-development" },
   },
 } as const;
 

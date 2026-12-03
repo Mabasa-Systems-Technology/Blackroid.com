@@ -17,24 +17,24 @@ const startingPoints = [
     service: "Insurance Transformation",
   },
   {
-    problem: "Financial operations are costly and hard to control.",
-    approach: "Transform the operating model around integrated systems.",
-    service: "Financial Services Transformation",
+    problem: "Policyholder service is slowed by disconnected processes.",
+    approach: "Redesign the operating model around consistent service.",
+    service: "Insurance Transformation",
   },
   {
-    problem: "Systems are disconnected and reporting cannot be relied on.",
+    problem: "Insurance systems are disconnected and reporting cannot be relied on.",
     approach: "Connect them so information is accurate where it is used.",
-    service: "Financial Services Transformation",
+    service: "Insurance Transformation",
   },
   {
     problem: "You need engineering capability without hiring a team.",
     approach: "Add a dedicated team that takes responsibility for delivery.",
-    service: "Technology & Engineering",
+    service: "Engineering Team Outsourcing",
   },
   {
     problem: "Technology needs to be built, run and scaled.",
     approach: "Engineer and support it as a long-term partner.",
-    service: "Technology & Engineering",
+    service: "Engineering Team Outsourcing",
   },
 ];
 

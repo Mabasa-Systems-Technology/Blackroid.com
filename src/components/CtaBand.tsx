@@ -4,9 +4,9 @@ import { Reveal } from "./ui/Reveal";
 import { unsplash } from "@/lib/site";
 
 export function CtaBand({
-  title = "Tell us the problem.",
-  body = "We will tell you the next step. No obligation.",
-  cta = "Discuss Your Operations",
+  title = "Start with the outcome.",
+  body = "Discuss insurance transformation or engineering team outsourcing. We will define a practical scope and measures of success.",
+  cta = "Discuss Your Priorities",
   href = "/contact",
 }: {
   title?: string;
