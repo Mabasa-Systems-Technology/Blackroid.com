@@ -1,6 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
 import { cn } from "@/lib/cn";
-import { HeroBackground } from "./HeroBackground";
 
 /** Dark editorial header used at the top of inner pages. */
 export function PageHero({
@@ -20,7 +19,7 @@ export function PageHero({
   return (
     <section className="relative isolate overflow-hidden bg-navy-950 text-white">
       <div aria-hidden="true" className="absolute inset-0 -z-10">
-        {background ?? <HeroBackground />}
+        {background ?? <div className="absolute inset-0 bg-navy-950" />}
       </div>
       <div
         className={cn(

@@ -6,7 +6,6 @@ import { Providers } from "@/components/Providers";
 import { CookieBanner } from "@/components/CookieBanner";
 import { JsonLd } from "@/components/JsonLd";
 import { site } from "@/lib/site";
-import { services } from "@/lib/services";
 import { team } from "@/lib/team";
 import "./globals.css";
 
@@ -27,20 +26,17 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Blackroid | Insurance Transformation & Engineering Team Outsourcing",
+    default: "Blackroid | AI-native Insurance Operations",
     template: "%s | Blackroid",
   },
   description: site.description,
   applicationName: site.name,
   keywords: [
-    "business transformation South Africa",
-    "AI-native enterprise transformation",
-    "insurance transformation",
-    "engineering team outsourcing South Africa",
-    "technology engineering Johannesburg",
-    "dedicated engineering teams",
-    "software and data engineering",
-    "enterprise systems integration",
+    "insurance operations South Africa",
+    "claims administration discovery",
+    "outsourced insurance operations teams",
+    "insurance document processing",
+    "AI-native insurance operations Johannesburg",
   ],
   alternates: { canonical: "/" },
   openGraph: {
@@ -48,12 +44,12 @@ export const metadata: Metadata = {
     locale: site.locale,
     siteName: site.name,
     url: "/", // the home page; every other page sets its own
-    title: "Blackroid | Insurance Transformation & Engineering Team Outsourcing",
+    title: "Blackroid | AI-native Insurance Operations",
     description: site.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blackroid | Insurance Transformation & Engineering Team Outsourcing",
+    title: "Blackroid | AI-native Insurance Operations",
     description: site.description,
   },
   robots: {
@@ -92,7 +88,7 @@ const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
+      "@type": "Organization",
       "@id": `${site.url}/#organization`,
       name: site.name,
       legalName: site.legalName,
@@ -100,16 +96,14 @@ const structuredData = {
       logo: `${site.url}/brand/logo-dark.png`,
       image: `${site.url}/opengraph-image`,
       description: site.description,
-      slogan: "Complex Operations. Handled.",
+      slogan: site.tagline,
       areaServed: { "@type": "Country", name: site.country },
-      audience: { "@type": "BusinessAudience", audienceType: "Established businesses, corporations and institutions" },
+      audience: { "@type": "BusinessAudience", audienceType: "Insurance businesses and their operations leaders" },
       knowsAbout: [
-        "Business transformation",
-        "Insurance operating models",
-        "Engineering team outsourcing",
-        "Software and AI engineering",
-        "Data engineering and data science",
-        "Enterprise systems integration",
+        "Insurance operations",
+        "Claims administration",
+        "Operational outsourcing",
+        "Insurance customer communication",
       ],
       ...(site.publicEmail ? { email: site.publicEmail } : {}),
       telephone: site.phone,
@@ -128,19 +122,7 @@ const structuredData = {
       // Only named people are published as structured data; nothing is invented.
       ...(founders.length ? { founder: founders } : {}),
       ...(staff.length ? { employee: staff } : {}),
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Insurance Transformation and Engineering Team Outsourcing",
-        itemListElement: services.map((s) => ({
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: s.title,
-            description: s.short,
-            url: `${site.url}/services/${s.slug}`,
-          },
-        })),
-      },
+      // Proposed services are described on WebPages, not advertised as available Offers.
     },
     {
       "@type": "WebSite",
@@ -156,7 +138,7 @@ const structuredData = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-ZA" className={`${interTight.variable} ${plexMono.variable}`}>
+    <html lang="en-ZA" data-scroll-behavior="smooth" className={`${interTight.variable} ${plexMono.variable}`}>
       <body>
         <Providers>
           <Header />

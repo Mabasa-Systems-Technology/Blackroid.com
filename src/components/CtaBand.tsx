@@ -1,12 +1,8 @@
-import Image from "next/image";
 import { ButtonLink } from "./ui/Button";
-import { Reveal } from "./ui/Reveal";
-import { unsplash } from "@/lib/site";
-
 export function CtaBand({
-  title = "Start with the outcome.",
-  body = "Discuss insurance transformation or engineering team outsourcing. We will define a practical scope and measures of success.",
-  cta = "Discuss Your Priorities",
+  title = "Tell us about the workload.",
+  body = "We are speaking with insurers about operational bottlenecks and outsourcing opportunities. Start with an enquiry, and we will reply by email.",
+  cta = "Get started",
   href = "/contact",
 }: {
   title?: string;
@@ -15,27 +11,17 @@ export function CtaBand({
   href?: string;
 }) {
   return (
-    // clip-path turns the section into a window onto a viewport-fixed photo,
-    // so the image stays still while the page scrolls past it.
-    <section className="relative isolate bg-navy-900 text-white [clip-path:inset(0)]">
-      <div aria-hidden="true" className="fixed inset-0 -z-10">
-        <Image
-          src={unsplash("photo-1508385082359-f38ae991e8f2")}
-          alt=""
-          fill
-          sizes="100vw"
-          className="object-cover object-center"
-        />
-        <div className="absolute inset-0 bg-[linear-gradient(100deg,rgb(0_12_31/0.7)_0%,rgb(0_12_31/0.35)_55%,rgb(0_12_31/0.1)_100%)]" />
-      </div>
-      <div className="container-site flex min-h-[80svh] flex-col justify-center py-28 lg:py-40">
-        <Reveal className="max-w-3xl">
-          <h2 className="text-display font-light text-balance">{title}</h2>
-          {body && <p className="mt-8 max-w-xl text-lg leading-relaxed text-white/75">{body}</p>}
-          <ButtonLink href={href} variant="light" className="mt-12">
+    <section className="bg-navy-950 py-16 text-white lg:py-24">
+      <div className="container-site grid items-center gap-8 lg:grid-cols-12">
+        <div className="lg:col-span-8">
+          <h2 className="text-title font-light">{title}</h2>
+          {body && <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/80">{body}</p>}
+        </div>
+        <div className="lg:col-span-4 lg:text-right">
+          <ButtonLink href={href} variant="light" arrow={false}>
             {cta}
           </ButtonLink>
-        </Reveal>
+        </div>
       </div>
     </section>
   );

@@ -1,116 +1,138 @@
-/**
- * Two offerings: Insurance Transformation and Engineering Team Outsourcing.
- * Insurance is the transformation focus; engineering teams work across industries.
- * Older service addresses redirect here (see next.config.ts).
- *
- * Describe aims and the work, not results that have not been demonstrated. No certifications or
- * regulatory authorisation may be claimed.
- */
+/** Proposed service areas, not validated or currently available commercial offers. See README.md. */
 export type ServiceGroup = "managed" | "technology";
-
 export type Service = {
   slug: string;
   number: string;
   group: ServiceGroup;
   title: string;
-  /** The industry this area serves, shown on the home page cards. */
   industry: string;
-  /** A business problem and a potential outcome, in two short sentences. */
   plain: string;
-  /** Used for page descriptions and search data. */
   short: string;
   intro: string;
   capabilities: string[];
   image: string;
   imageAlt: string;
-  /** A one-line promise for the services page. */
   pitch?: string;
-  /** What we do, one benefit-led line each, shown as a checklist on the services page. */
   offerings?: { title: string; text: string }[];
-  /** Two photographs for the fuller services-page layout. */
   gallery?: [string, string];
   galleryAlt?: string;
-  /** True when the second photograph is upright (portrait) rather than wide. */
   galleryPortrait?: boolean;
-  /** A related page that belongs to this area. */
   related?: { label: string; href: string };
 };
-
-export const serviceGroups: Record<ServiceGroup, { title: string; intro: string; note?: string }> = {
+export const discoveryStatus = "Proposed services. In customer discovery, starting with claims administration.";
+export const serviceGroups = {
   managed: {
-    title: "Insurance Transformation",
-    intro: "Operating model redesign and intelligent infrastructure to transform organisations into AI-native enterprises.",
-    note: "Insurance Transformation: we help South African insurers redesign operating models, embed intelligence into decisions and processes, and measure progress against agreed business outcomes.",
+    title: "Insurance operations",
+    intro: "Intelligent infrastructure, specialist expertise and outsourced operational teams.",
+    note: discoveryStatus,
   },
   technology: {
-    title: "Engineering Team Outsourcing",
-    intro: "Dedicated engineering capability, without building an internal technology team.",
+    title: "Intelligent infrastructure",
+    intro: "Supporting operational delivery, not a standalone technology service.",
   },
 };
-
 export const services: Service[] = [
   {
-    slug: "insurance-operations",
+    slug: "claims-administration",
     number: "01",
     group: "managed",
-    title: "Insurance Transformation",
+    title: "Claims administration",
     industry: "Insurance",
-    plain:
-      "Processes that were not designed for intelligence cost insurers time, margin and accuracy. We redesign how work, decisions and risk operate.",
+    plain: "Less administration. More attention to each claim.",
     short:
-      "Business transformation for insurers: processes, decision frameworks, risk operations and infrastructure redesigned around measurable improvement.",
+      "Exploring claims administration support with insurers. Our initial commercial hypothesis is being tested through customer discovery.",
     intro:
-      "We help South African insurers become AI-native enterprises. We redesign processes, decision frameworks, risk operations and infrastructure to target lower losses, stronger profitability, greater capacity and a better policyholder experience.",
+      "Claims administration is our initial commercial hypothesis. We are speaking with insurers about backlogs, document handling and coordination to understand where managed support could make a measurable difference.",
     capabilities: [
-      "Business process redesign for operational efficiency and capacity",
-      "Decision frameworks for accuracy, consistency and oversight",
-      "Risk operations focused on reducing financial losses",
-      "Intelligent infrastructure that supports profitable operations",
-      "Policyholder journeys designed for clear, reliable service",
+      "Claim intake and case preparation",
+      "Document collection and completeness checks",
+      "Workflow coordination and escalation",
+      "Customer updates within agreed authority",
     ],
-    image: "/images/insurance-operations.webp",
-    imageAlt: "A smiling specialist standing beside a whiteboard with the word insurance written on it",
-    pitch: "Transform the operating model around efficiency, profitability and policyholders.",
-    offerings: [
-      {
-        title: "Operational efficiency and capacity",
-        text: "Redesign processes so more work gets done with less effort.",
-      },
-      { title: "Losses and profitability", text: "Strengthen risk operations to target preventable losses and protect margins." },
-      { title: "Decision accuracy", text: "Build decision frameworks that are consistent and traceable." },
-      { title: "Policyholder experience", text: "Redesign service journeys for timely, clear and consistent interactions." },
-    ],
-    gallery: ["/images/insurance-team.webp", "/images/insurance-review.webp"],
-    galleryAlt: "Colleagues reviewing a case together at a laptop",
+    image: "/images/insurance-team.webp",
+    imageAlt: "Colleagues reviewing a case together",
   },
   {
-    slug: "enterprise-engineering",
+    slug: "outsourced-insurance-teams",
     number: "02",
-    group: "technology",
-    title: "Engineering Team Outsourcing",
-    industry: "Across industries",
-    plain:
-      "Build, operate and scale technology without establishing an internal team. We take responsibility for agreed technical delivery and ongoing support.",
+    group: "managed",
+    title: "Outsourced insurance operations teams",
+    industry: "Insurance",
+    plain: "Dedicated people for defined insurance workloads.",
     short:
-      "Dedicated engineering teams for software, AI, data, systems integration, cloud and architecture, with ongoing support.",
+      "A proposed managed-team model for insurance operations, combining specialist expertise and intelligent infrastructure. Currently under validation.",
     intro:
-      "Our Engineering Team Outsourcing offering provides dedicated capability across industries, without the overhead of recruiting and managing an internal technology team. As a long-term delivery partner, we take responsibility for agreed architecture, implementation and ongoing engineering and operational support.",
+      "We are exploring dedicated operational teams that take responsibility for a defined workload. The proposed model combines people, infrastructure and delivery oversight, with scope and service levels agreed before any work begins.",
     capabilities: [
-      "Dedicated engineering teams",
-      "Software engineering",
-      "AI engineering",
-      "Data engineering and data science",
-      "Enterprise systems integration",
-      "Cloud and technology infrastructure",
-      "Technology consulting and architecture",
-      "Ongoing engineering and operational support",
+      "Defined operational workloads",
+      "Specialist staffing and supervision",
+      "Quality review and escalation",
+      "Capacity planning and reporting",
     ],
-    image: "/images/enterprise-transformation.webp",
-    imageAlt: "Engineers at their desks working through a system problem together",
-    related: { label: "Dedicated engineering teams", href: "/outsourced-development" },
+    image: "/images/enterprise-meeting.webp",
+    imageAlt: "Colleagues planning operational work",
+  },
+  {
+    slug: "document-processing",
+    number: "03",
+    group: "managed",
+    title: "Document processing and verification",
+    industry: "Insurance",
+    plain: "Explore support for checking information, finding gaps and preparing documents for review.",
+    short:
+      "Proposed insurance document processing and verification support. We are validating workflows, review requirements and outsourcing demand.",
+    intro:
+      "We are investigating the effort involved in collecting, processing and checking insurance documents. Human review, handling rules and escalation paths would need to be defined for each workload.",
+    capabilities: [
+      "Document intake and classification",
+      "Information capture",
+      "Completeness and consistency checks",
+      "Exceptions referred for human review",
+    ],
+    image: "/images/insurance-review.webp",
+    imageAlt: "Colleagues reviewing information at a laptop",
+  },
+  {
+    slug: "policy-administration",
+    number: "04",
+    group: "managed",
+    title: "Policy administration support",
+    industry: "Insurance",
+    plain: "Explore administrative support for accurate policy records and coordinated updates.",
+    short:
+      "Proposed policy administration support for insurers. Service scope and demand are being explored through customer discovery.",
+    intro:
+      "We are exploring where administrative support could reduce manual effort in maintaining policy information. Any future service would operate within the insurer's instructions, access permissions and approval boundaries.",
+    capabilities: [
+      "Policy record maintenance",
+      "Administrative update preparation",
+      "Document and information follow-up",
+      "Review queues and exception reporting",
+    ],
+    image: "/images/insurance-review.webp",
+    imageAlt: "A team reviewing operational records",
+  },
+  {
+    slug: "customer-support",
+    number: "05",
+    group: "managed",
+    title: "Customer communication and operational support",
+    industry: "Insurance",
+    plain: "Explore clearer updates and better coordination between customers and operational teams.",
+    short:
+      "Proposed customer communication and operational support for insurance businesses, subject to discovery and an agreed service scope.",
+    intro:
+      "We are exploring support for routine customer communication and operational follow-up. The aim is to reduce repeated enquiries and keep people informed, with clear escalation to the insurer where judgement or authority is required.",
+    capabilities: [
+      "Routine status updates",
+      "Information requests and follow-up",
+      "Enquiry routing",
+      "Escalation and communication records",
+    ],
+    image: "/images/insurance-team.webp",
+    imageAlt: "An operational team working together",
   },
 ];
-
 export function getService(slug: string) {
   return services.find((s) => s.slug === slug);
 }

@@ -52,26 +52,19 @@ export function CookieBanner() {
     >
       <p className="text-lg font-medium text-ink">We value your privacy</p>
       <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-        We use cookies to improve your browsing experience and understand how the site is used. By clicking
-        &ldquo;Accept All&rdquo;, you consent to our use of cookies.{" "}
+        This site uses browser storage for this notice and your enquiry confirmation. We do not use analytics or
+        advertising cookies.{" "}
         <Link href="/privacy" className="text-ink underline underline-offset-4">
           Privacy Policy
         </Link>
       </p>
-      <div className="mt-5 grid grid-cols-2 gap-3">
+      <div className="mt-5 grid gap-3">
         <button
           type="button"
           onClick={() => save("rejected")}
           className="h-11 rounded-[3px] border border-line-strong text-sm font-medium text-ink transition-colors hover:border-ink"
         >
-          Reject All
-        </button>
-        <button
-          type="button"
-          onClick={() => save("accepted")}
-          className="h-11 rounded-[3px] bg-accent text-sm font-medium text-white transition-colors hover:bg-accent-deep"
-        >
-          Accept All
+          Got it
         </button>
       </div>
     </div>

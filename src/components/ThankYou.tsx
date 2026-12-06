@@ -1,7 +1,6 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { HeroBackground } from "./HeroBackground";
 import { ButtonLink } from "./ui/Button";
 import { readSubmitter } from "@/lib/thanks";
 
@@ -9,12 +8,12 @@ const copy = {
   enquiry: {
     line: "We'll read it and reply by email.",
     primary: { label: "Back to home", href: "/" },
-    secondary: { label: "Our expertise", href: "/services" },
+    secondary: { label: "Proposed service areas", href: "/services" },
   },
   proposal: {
-    line: "We'll review your delivery objectives and discuss scope, responsibilities and next steps.",
+    line: "We'll review your operational needs and reply by email. Any proposed service remains subject to validation.",
     primary: { label: "Back to home", href: "/" },
-    secondary: { label: "Engineering Team Outsourcing", href: "/outsourced-development" },
+    secondary: { label: "Proposed service areas", href: "/services" },
   },
 } as const;
 
@@ -27,10 +26,6 @@ export function ThankYou({ kind }: { kind: keyof typeof copy }) {
 
   return (
     <section className="relative isolate flex min-h-svh items-center justify-center overflow-hidden bg-navy-950 px-5 py-32 text-center text-white">
-      <div aria-hidden="true" className="absolute inset-0 -z-10">
-        <HeroBackground />
-      </div>
-
       <div role="status" className="flex flex-col items-center">
         <div className="relative flex size-28 items-center justify-center">
           <span aria-hidden="true" className="thanks-ring absolute inset-0 rounded-full border border-white/60" />

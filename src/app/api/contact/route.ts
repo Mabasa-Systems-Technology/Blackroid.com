@@ -79,16 +79,16 @@ export async function POST(req: NextRequest) {
     ["Email", d.email],
     ["Company", d.company],
     ["Phone", d.phone || "Not provided"],
-    ["Service of interest", d.service],
+    ["Workload of interest", d.service],
     ["Estimated budget", d.budget || "Not provided"],
   ];
 
   const text = [
-    "New project enquiry from the Blackroid website",
+    "New insurance operations discovery enquiry from the Blackroid website",
     "",
     ...rows.map(([k, v]) => `${k}: ${v}`),
     "",
-    "Project description:",
+    "Operational challenge:",
     d.message,
     "",
     `Submitted: ${new Date().toISOString()}`,
@@ -96,7 +96,7 @@ export async function POST(req: NextRequest) {
 
   const html = `
     <div style="font-family:Arial,sans-serif;color:#0a1324;max-width:640px">
-      <h2 style="font-weight:400">New project enquiry</h2>
+      <h2 style="font-weight:400">New insurance operations discovery enquiry</h2>
       <table cellpadding="8" style="border-collapse:collapse;width:100%">
         ${rows
           .map(
@@ -105,14 +105,14 @@ export async function POST(req: NextRequest) {
           )
           .join("")}
       </table>
-      <h3 style="font-weight:500;margin-top:24px">Project description</h3>
+      <h3 style="font-weight:500;margin-top:24px">Operational challenge</h3>
       <p style="white-space:pre-wrap;line-height:1.6">${escapeHtml(d.message)}</p>
       <p style="color:#5e6778;font-size:12px;margin-top:24px">Submitted via the Blackroid website contact form.</p>
     </div>`;
 
   try {
     await sendMail({
-      subject: `[Blackroid] Project enquiry: ${d.company} | ${d.service}`.replace(/[\r\n]+/g, " "),
+      subject: `[Blackroid] Discovery enquiry: ${d.company} | ${d.service}`.replace(/[\r\n]+/g, " "),
       text,
       html,
       replyTo: d.email,

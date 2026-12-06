@@ -7,10 +7,13 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { services } from "@/lib/services";
 import { cn } from "@/lib/cn";
 
-/** The words that complete "We help organisations ...", one per service. */
+/** Proposed workloads, displayed in the existing rotating showcase. */
 const phrases: Record<string, string> = {
-  "insurance-operations": "transform how insurers operate.",
-  "enterprise-engineering": "build, run and scale technology.",
+  "claims-administration": "simpler claims administration.",
+  "outsourced-insurance-teams": "dedicated operations teams.",
+  "document-processing": "clearer document workflows.",
+  "policy-administration": "simpler policy administration.",
+  "customer-support": "better customer communication.",
 };
 
 const SLIDE_SECONDS = 4;
@@ -38,11 +41,11 @@ export function ServicesShowcase() {
         onMouseEnter={() => setHovering(true)}
         onMouseLeave={() => setHovering(false)}
       >
-        <h2 className="sr-only">What we do</h2>
+        <h2 className="sr-only">Proposed insurance operations services</h2>
 
         {/* The statement, finished by the active practice. */}
         <div aria-hidden="true" className="text-headline font-light lg:col-span-6">
-          <p className="text-ink">We help organisations</p>
+          <p className="text-ink">We are exploring</p>
           <div className="relative h-[2.4em] overflow-hidden">
             <AnimatePresence mode="wait" initial={false}>
               <motion.p

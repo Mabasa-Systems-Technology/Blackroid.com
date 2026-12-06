@@ -5,7 +5,8 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "Leadership",
-  description: "The leadership team at Blackroid, accountable for insurance transformation and engineering team outsourcing.",
+  description:
+    "Meet Blackroid's leadership as the company develops its insurance operations service model through customer discovery.",
   path: "/leadership",
 });
 
@@ -13,7 +14,7 @@ export default function LeadershipPage() {
   return (
     <>
       <PageHero title="Leadership." compact />
-      <Leadership title="Accountable for your results." />
+      <Leadership title="The people behind Blackroid." />
       <CtaBand />
     </>
   );

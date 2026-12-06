@@ -15,6 +15,8 @@
 
 # next.js
 /.next/
+/.next-dev/
+/.next-stale/
 /out/
 
 # production
@@ -26,6 +28,7 @@
 
 # debug
 npm-debug.log*
+dev-server*.log
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*

@@ -5,12 +5,11 @@ import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Privacy Policy",
-  description:
-    "How Blackroid collects, uses and protects personal information in line with the Protection of Personal Information Act (POPIA).",
+  description: "Blackroid's draft privacy policy for website enquiries. Subject to confirmation and legal review.",
   path: "/privacy",
 });
 
-const LAST_UPDATED = "22 October 2026";
+const LAST_UPDATED = "5 December 2026";
 
 /** Placeholder that must be completed before this policy is published as final. */
 function ToConfirm({ children }: { children: React.ReactNode }) {
@@ -63,12 +62,12 @@ export default function PrivacyPage() {
             <p>When you submit an enquiry through our contact form, we collect:</p>
             <ul>
               <li>your full name, work email address and company name;</li>
-              <li>the service you are interested in and, optionally, an estimated project budget; and</li>
-              <li>the project description and any other information you choose to include in your message.</li>
+              <li>an optional phone number and the operational workload you are interested in; and</li>
+              <li>a description of your operational challenge and other information you include in your message.</li>
             </ul>
             <p>
-              Please do not include special personal information (such as health information) or information about other
-              individuals in your enquiry unless it is necessary.
+              Do not include policyholder records, claims files, identity documents, health information or other
+              sensitive personal information in this public enquiry form.
             </p>
             <h3>Information collected automatically</h3>
             <p>
@@ -147,9 +146,10 @@ export default function PrivacyPage() {
 
             <h2>9. Cookies</h2>
             <p>
-              This website does not set advertising, tracking or analytics cookies. Any cookies or similar storage used
-              are strictly necessary for the website to function. If this changes, we will update this policy and, where
-              required, ask for your consent first.
+              This website does not set advertising, tracking or analytics cookies. Local storage remembers dismissal of
+              the privacy notice; session storage holds your first name for the enquiry confirmation. The enquiry form
+              does not save drafts in browser storage. If this changes, we will update this policy and, where required,
+              ask for your consent first.
             </p>
 
             <h2>10. Children</h2>

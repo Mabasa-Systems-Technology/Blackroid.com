@@ -1,3 +1,4 @@
+/** Proposed engagement process. Live workloads require validation and an agreed scope. */
 export type Stage = {
   number: string;
   title: string;
@@ -7,71 +8,58 @@ export type Stage = {
   deliverables: string[];
   fromYou: string[];
 };
-
 export const stages: Stage[] = [
   {
     number: "01",
-    title: "Understand",
-    summary: "Identify the operational challenge, its business impact and the limits of existing processes.",
-    detail:
-      "We start with how the work is done today and what it costs: the delays, the manual effort and the impact on the business.",
+    title: "Share the workload",
+    summary: "Tell us where work slows down, what volumes look like and what needs to improve.",
+    detail: "Start with a written enquiry. A meeting is optional, not a prerequisite.",
     activities: [
-      "Review of the operating model, processes and decision responsibilities",
-      "Baseline of costs, losses, accuracy, capacity and service experience",
-      "Assessment of systems, infrastructure, controls and dependencies",
-      "Agreement on what needs to improve",
+      "Understand current processes and bottlenecks",
+      "Discuss volumes, turnaround and rework",
+      "Identify potential outsourcing boundaries",
     ],
-    deliverables: ["Summary of findings", "Operational challenge and business impact", "Initial options"],
-    fromYou: ["Access to key people and process information", "Context on priorities and constraints"],
+    deliverables: ["A shared view of the operational problem", "Questions to resolve in discovery"],
+    fromYou: ["A high-level description, without policyholder data"],
   },
   {
     number: "02",
-    title: "Establish Value",
-    summary: "Define measurable improvements and begin with a focused assessment or commercial engagement.",
-    detail:
-      "Before anything scales, we agree what will be measured and what it is worth. We start small, with a scope and a price to match.",
+    title: "Validate the fit",
+    summary: "Assess the opportunity and agree what would make a limited engagement worthwhile.",
+    detail: "We validate demand, staffing, infrastructure and delivery requirements before proposing a service.",
     activities: [
-      "Definition of measurable economic and operational improvements",
-      "Design of the target operating model or engineering delivery scope",
-      "Agreement on scope, boundaries and approvals",
-      "Commercial terms and success measures",
+      "Confirm workload and authority boundaries",
+      "Assess data handling and specialist requirements",
+      "Define a baseline and success measures",
     ],
-    deliverables: [
-      "Measurable improvement targets",
-      "Scoped engagement proposal",
-      "Agreed security and governance boundaries",
-    ],
-    fromYou: ["Feedback on priorities", "Sign-off on scope and boundaries"],
+    deliverables: ["A proposed scope, if there is a fit", "A clear decision on whether to proceed"],
+    fromYou: ["Operational context and review of the proposal"],
   },
   {
     number: "03",
-    title: "Deliver",
-    summary: "Execute the agreed work within clearly defined operational, security and governance boundaries.",
-    detail:
-      "We deliver in visible stages, within the access, data protection and approval limits agreed with you. You see results as they arrive.",
+    title: "Agree a controlled start",
+    summary:
+      "If the opportunity is validated, agree responsibilities, controls and commercial terms before any live work.",
+    detail: "A future pilot would need a signed scope and readiness review. Discovery is not a service commitment.",
     activities: [
-      "Implementation of redesigned processes, decision frameworks and systems",
-      "Work within agreed security, data protection and approval boundaries",
-      "Engineering delivery and progress reporting against agreed measures",
-      "Handover and documentation",
+      "Agree approvals, access and escalation",
+      "Define reporting and quality review",
+      "Confirm commercial terms and readiness",
     ],
-    deliverables: ["Delivered improvements", "Performance against agreed measures", "Documentation and handover"],
-    fromYou: ["Regular reviews", "Timely decisions and approvals"],
+    deliverables: ["Agreed responsibilities and service boundaries", "A readiness decision before live delivery"],
+    fromYou: ["Authorised approvals and governance requirements"],
   },
   {
     number: "04",
-    title: "Scale",
-    summary:
-      "Expand the transformation or engineering partnership once performance, trust and delivery requirements have been demonstrated.",
-    detail:
-      "Where the results justify it, we take on more: a wider transformation, or ongoing engineering and operational support. Responsibility is earned in steps, not requested up front.",
+    title: "Review before expanding",
+    summary: "Measure any agreed pilot against its baseline before considering wider operational responsibility.",
+    detail: "Expansion would follow evidence of value, not an assumption of success.",
     activities: [
-      "Review of results against agreed measures",
-      "Agreement on extended or ongoing scope",
-      "Capacity and governance planning",
-      "Ongoing performance reporting",
+      "Review cost, turnaround and quality",
+      "Assess customer experience and exceptions",
+      "Decide whether to refine, expand or stop",
     ],
-    deliverables: ["Outcome review", "Proposal for the next stage of the partnership"],
-    fromYou: ["Feedback on results", "Decision on expanding scope"],
+    deliverables: ["An evidence-based outcome review", "An agreed next step"],
+    fromYou: ["Feedback and a decision on next steps"],
   },
 ];

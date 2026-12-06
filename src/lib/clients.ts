@@ -1,78 +1,10 @@
-/**
- * Businesses Blackroid has worked with.
- *
- * `feedback` must be the client's own words, approved by them for publication.
- * A testimonial is shown only when `approved` is true and the quote, name and role are all filled in.
- * Placeholder feedback is disabled until the client supplies and approves their own words.
- *
- * PLACEHOLDER: every quote below is temporary text written to show how the rotating feedback looks.
- * It has been rewritten to match Blackroid's positioning, but it is still NOT anyone's own words.
- * Names and roles for Olyxee, FreightShift and TechXM are real; their quotes are NOT their words.
- * Replace each quote with the person's own approved words before it is shown publicly.
- */
+/** Only publish clients and quotes with evidence and publication approval. */
 export type Client = {
   name: string;
-  /** Trimmed transparent logo in /public/clients. Falls back to the name as text when absent. */
-  logo?: {
-    src: string;
-    width: number;
-    height: number;
-    /** Tailwind height class, to balance visual weight. */ heightClass: string;
-  };
-  /**
-   * `photo` is optional: a square portrait of the person in /public/people (e.g. "/people/jane.jpg").
-   * Without it the card shows a neutral avatar.
-   */
+  logo?: { src: string; width: number; height: number; heightClass: string };
   feedback?: { quote: string; person: string; role: string; photo?: string; approved?: boolean };
 };
-
-export const clients: Client[] = [
-  {
-    name: "Anthropic",
-    logo: { src: "/clients/anthropic.png", width: 1116, height: 128, heightClass: "h-5" },
-    feedback: {
-      approved: false, // switched off: no verified engagement, so it is not shown as a client
-      quote: "We build on Claude to run complex operations at speed, and our specialists stand behind every outcome.",
-      // In Blackroid's own voice, not a quote from Anthropic.
-      person: "Blackroid",
-      role: "On building with Claude",
-    },
-  },
-  {
-    name: "Olyxee",
-    logo: { src: "/clients/olyxee.png", width: 127, height: 128, heightClass: "h-10" },
-    feedback: {
-      approved: false,
-      quote: "They understood the business problem first, then delivered the solution to it.",
-      person: "Alisha Fatima",
-      role: "VP of Engineering",
-      photo: "/people/alisha-fatima.webp",
-    },
-  },
-  {
-    name: "FreightShift International Logistics",
-    logo: { src: "/clients/freightshift.png", width: 836, height: 128, heightClass: "h-8" },
-    feedback: {
-      approved: false,
-      quote: "They looked at how our operation actually runs, not only the software around it.",
-      person: "Jack Maluleke",
-      role: "CEO and Founder",
-      photo: "/people/jack-maluleke.webp",
-    },
-  },
-  {
-    name: "TechXM",
-    logo: { src: "/clients/techxm.png", width: 317, height: 128, heightClass: "h-9" },
-    feedback: {
-      approved: false,
-      quote: "Specialist depth when we needed it, without adding permanent headcount.",
-      person: "Brian Motsweni",
-      role: "CTO",
-      photo: "/people/brian-motsweni.webp",
-    },
-  },
-];
-
+export const clients: Client[] = [];
 export const testimonials = clients.filter(
   (c): c is Client & { feedback: NonNullable<Client["feedback"]> } =>
     c.feedback?.approved === true && !!c.feedback.quote && !!c.feedback.person && !!c.feedback.role,

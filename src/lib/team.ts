@@ -43,13 +43,6 @@ export const team: TeamMember[] = [
     focus: "50% 25%",
   },
   {
-    name: "Zamokuhle Mazibuko",
-    email: "zamokuhle.mazibuko@olyxee.com",
-    role: "Chief Technology Officer",
-    image: "/team/cto.webp",
-    focus: "50% 25%",
-  },
-  {
     name: "Jack Maluleke",
     email: "jack.maluleke@olyxee.com",
     role: "Head of Business Development & Partnerships",

@@ -139,7 +139,7 @@ export function Header() {
 
           <nav aria-label="Primary" className="hidden lg:block">
             <ul className="flex items-center gap-1">
-              {navigation.slice(1).map((item) => {
+              {navigation.slice(1, -1).map((item) => {
                 const active = isActive(pathname, item.href);
                 return (
                   <li key={item.href}>
@@ -164,6 +164,26 @@ export function Header() {
                   </li>
                 );
               })}
+              <li>
+                <Link
+                  href="/contact"
+                  aria-current={isActive(pathname, "/contact") ? "page" : undefined}
+                  className={cn(
+                    "relative rounded px-3.5 py-2 text-[0.9375rem] transition-colors duration-300",
+                    solid ? "text-ink-soft hover:text-ink" : "text-white/75 hover:text-white",
+                    isActive(pathname, "/contact") && (solid ? "text-ink" : "text-white"),
+                  )}
+                >
+                  Contact
+                  <span
+                    aria-hidden="true"
+                    className={cn(
+                      "absolute inset-x-3.5 -bottom-0.5 h-px origin-left bg-current transition-transform duration-500 ease-out-expo",
+                      isActive(pathname, "/contact") ? "scale-x-100" : "scale-x-0",
+                    )}
+                  />
+                </Link>
+              </li>
             </ul>
           </nav>
 
@@ -179,7 +199,7 @@ export function Header() {
             </Link>
             <div className="hidden sm:block">
               <ButtonLink href="/contact" variant={solid ? "primary" : "outline-light"} className="h-11 px-5">
-                Contact Blackroid
+                Get Started
               </ButtonLink>
             </div>
             <button
@@ -259,7 +279,7 @@ export function Header() {
                 className="mt-10"
               >
                 <ButtonLink href="/contact" variant="primary" className="h-14 w-full text-base">
-                  Contact Blackroid
+                  Get Started
                 </ButtonLink>
 
                 {/* Existing clients: a real button with an icon and a caption, so it cannot be missed. */}

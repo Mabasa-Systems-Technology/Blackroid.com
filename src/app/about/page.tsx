@@ -11,9 +11,9 @@ import markLight from "../../../public/brand/mark-light.png";
 import aboutHero from "../../../public/images/about-hero.webp";
 
 export const metadata = pageMetadata({
-  title: "About: Insurance Transformation and Engineering Team Outsourcing",
+  title: "About Blackroid: Insurance Operations and Specialist Teams",
   description:
-    "Blackroid focuses on insurance transformation and engineering team outsourcing, helping South African insurers become AI-native and businesses scale technical delivery.",
+    "Blackroid helps insurers simplify operations with intelligent technology and specialist people, while helping organisations access the expertise they need.",
   path: "/about",
 });
 
@@ -76,19 +76,27 @@ export default function AboutPage() {
               className="space-y-6 text-lg leading-relaxed text-ink-soft lg:col-span-6 lg:col-start-7"
             >
               <p>
-                Blackroid is a business transformation and technology engineering company based in Johannesburg. We help
-                South African insurers become AI-native enterprises and provide outsourced engineering teams for
-                accountable technical delivery across industries.
+                Blackroid helps insurers run difficult operational work with intelligent technology and specialist
+                people. We are building an AI-native services company around the work that matters.
               </p>
               <p>
-                Adopting AI is not transformation. Intelligence has to become part of how an organisation operates,
-                makes decisions and creates value. We redesign processes, decision frameworks and infrastructure
-                around measurable economic and operational improvements.
+                We start with insurance. We help insurers lower operating costs, make claims easier to manage and give
+                customers a better service by taking on the work that slows teams down.
               </p>
               <p>
-                Our two offerings are Insurance Transformation and Engineering Team Outsourcing. We transform
-                insurance operations and provide dedicated engineering across industries. As a long-term
-                partner, we take responsibility for agreed delivery, from architecture and implementation to ongoing support.
+                We also help organisations access the people they need, including engineers, scientists, researchers
+                and insurance specialists, without having to build every capability in-house.
+              </p>
+              <p>
+                We bring capable people together with intelligent computing infrastructure to get real work done. We
+                focus on the outcome, not on selling software or handing over a set of recommendations.
+              </p>
+              <p>
+                Our goal is simple: make it easier for organisations to find expertise, run their operations and solve
+                hard problems.
+              </p>
+              <p className="font-medium text-ink">
+                We solve what slows your business down.
               </p>
             </Reveal>
           </div>

@@ -32,10 +32,10 @@ export const contactSchema = z.object({
     .string()
     .trim()
     .max(30, "Phone number is too long.")
-    .regex(/^[+()ds-]*$/, "Please use digits, spaces and + only.")
+    .regex(/^[+()\d\s-]*$/, "Please use digits, spaces and + only.")
     .optional()
     .or(z.literal("")),
-  service: z.enum(serviceOptions, { message: "Please choose the capability involved." }),
+  service: z.enum(serviceOptions, { message: "Please choose the workload involved." }),
   budget: z.union([z.enum(budgetOptions), z.literal("")]).optional(),
   message: z
     .string({ error: "Please describe the challenge." })

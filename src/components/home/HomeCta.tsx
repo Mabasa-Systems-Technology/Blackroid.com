@@ -9,10 +9,9 @@ export function HomeCta() {
     <section className="bg-navy-950 py-20 text-white lg:py-28">
       <div className="container-site grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
         <Reveal className="lg:col-span-7">
-          <h2 className="max-w-2xl text-headline font-light text-balance">Ready to transform how you operate?</h2>
+          <h2 className="max-w-2xl text-headline font-light text-balance">Making insurance simpler for everyone.</h2>
           <p className="mt-6 max-w-xl text-lg text-white/75">
-            Insurance Transformation to reshape how insurers operate. Engineering Team Outsourcing to build, operate and
-            scale what your business needs. Start with the outcome you want to improve.
+            We are speaking with insurers to validate claims administration support.
           </p>
           <div className="mt-10">
             <ButtonLink href="/contact" variant="light">

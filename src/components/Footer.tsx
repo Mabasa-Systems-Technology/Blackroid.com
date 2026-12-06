@@ -1,14 +1,28 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Logo } from "./ui/Logo";
-import { BbbeeBadge } from "./ui/BbbeeBadge";
 import { SocialLinks } from "./SocialLinks";
-import { navigation, site } from "@/lib/site";
-import { services } from "@/lib/services";
+import { site } from "@/lib/site";
 import wordmark from "../../public/brand/wordmark-light.png";
 
 const link = "text-[0.9375rem] leading-snug text-white/70 transition-colors hover:text-white focus-visible:text-white";
 const heading = "mb-5 text-sm font-medium text-white";
+
+const importantLinks = [
+  { label: "Services", href: "/services" },
+  { label: "About", href: "/about" },
+  { label: "Outsourcing", href: "/outsourced-development" },
+  { label: "Leadership", href: "/leadership" },
+  { label: "Client Login", href: site.clientPortalUrl },
+  { label: "Contact", href: "/contact" },
+];
+
+const legalLinks = [
+  { label: "Terms & conditions", href: "/legal" },
+  { label: "Privacy policy", href: "/privacy" },
+  { label: "Security & accountability", href: "/security" },
+  { label: "Legal information", href: "/legal" },
+];
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -19,62 +33,49 @@ export function Footer() {
           <div className="lg:col-span-3">
             <Logo tone="light" />
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-white/60">
-              Insurance Transformation and Engineering Team Outsourcing. Based in Johannesburg,
-              focused on South African businesses.
+              Making insurance simpler for everyone. AI-native insurance operations, currently in customer discovery.
             </p>
           </div>
 
-          <nav
-            aria-label="Footer"
-            className="grid grid-cols-2 gap-x-6 gap-y-12 sm:grid-cols-3 lg:col-span-9 lg:col-start-4 lg:gap-x-10"
-          >
-            <div className="order-1">
-              <h2 className={heading}>Company</h2>
+          <nav aria-label="Footer" className="grid grid-cols-2 gap-x-8 gap-y-12 sm:grid-cols-3 lg:col-span-9 lg:col-start-4 lg:gap-x-12">
+            <div>
+              <h2 className={heading}>Important links</h2>
               <ul className="space-y-3.5">
-                {navigation.map((item) => (
-                  <li key={item.href}>
+                {importantLinks.map((item) => (
+                  <li key={item.label}>
+                    {item.href.startsWith("http") ? (
+                      <a href={item.href} className={link}>
+                        {item.label}
+                      </a>
+                    ) : (
+                      <Link href={item.href} className={link}>
+                        {item.label}
+                      </Link>
+                    )}
+                  </li>
+                ))}
+                <li>
+                  <a href="https://olyxee.com/careers" className={link} target="_blank" rel="noopener noreferrer">
+                    Careers at Olyxee
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h2 className={heading}>Legal &amp; policies</h2>
+              <ul className="space-y-3.5">
+                {legalLinks.map((item) => (
+                  <li key={item.label}>
                     <Link href={item.href} className={link}>
                       {item.label}
                     </Link>
                   </li>
                 ))}
-                <li>
-                  <Link href={site.clientPortalUrl} className={link}>
-                    Client Login
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/leadership" className={link}>
-                    Leadership
-                  </Link>
-                </li>
-                <li>
-                  <a href="https://www.olyxee.com/careers" target="_blank" rel="noopener noreferrer" className={link}>
-                    Careers
-                  </a>
-                </li>
-                <li>
-                  <Link href="/privacy" className={link}>
-                    Privacy Policy
-                  </Link>
-                </li>
               </ul>
             </div>
 
-            <div className="order-3 col-span-2 sm:order-2 sm:col-span-1">
-              <h2 className={heading}>Services</h2>
-              <ul className="space-y-3.5">
-                {services.map((s) => (
-                  <li key={s.slug}>
-                    <Link href={`/services/${s.slug}`} className={link}>
-                      {s.title}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="order-2 sm:order-3">
+            <div>
               <h2 className={heading}>Contact</h2>
               <ul className="space-y-3.5">
                 <li>
@@ -111,7 +112,6 @@ export function Footer() {
           </p>
           <div className="flex items-center justify-between gap-6 sm:justify-end">
             <p>{site.country}</p>
-            <BbbeeBadge className="h-14 w-auto shrink-0" />
           </div>
         </div>
       </div>

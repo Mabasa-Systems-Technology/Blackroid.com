@@ -56,7 +56,7 @@ export async function POST(req: NextRequest) {
   ];
 
   const text = [
-    "New team proposal request from the Blackroid website",
+    "Legacy enquiry from the Blackroid website",
     "",
     ...rows.map(([k, v]) => `${k}: ${v}`),
     "",
@@ -68,7 +68,7 @@ export async function POST(req: NextRequest) {
 
   const html = `
     <div style="font-family:Arial,sans-serif;color:#0a0a0a;max-width:640px">
-      <h2 style="font-weight:400">New team proposal request</h2>
+      <h2 style="font-weight:400">Legacy enquiry</h2>
       <table cellpadding="8" style="border-collapse:collapse;width:100%">
         ${rows
           .map(
@@ -79,12 +79,12 @@ export async function POST(req: NextRequest) {
       </table>
       <h3 style="font-weight:500;margin-top:24px">Their description</h3>
       <p style="white-space:pre-wrap;line-height:1.6">${escapeHtml(d.message)}</p>
-      <p style="color:#666;font-size:12px;margin-top:24px">Submitted via the Blackroid outsourcing proposal form.</p>
+      <p style="color:#666;font-size:12px;margin-top:24px">Submitted via the retired Blackroid enquiry flow.</p>
     </div>`;
 
   try {
     await sendMail({
-      subject: `[Blackroid] Team proposal request: ${d.company} | ${d.startingPoint}`.replace(/[\r\n]+/g, " "),
+      subject: `[Blackroid] Legacy enquiry: ${d.company} | ${d.startingPoint}`.replace(/[\r\n]+/g, " "),
       text,
       html,
       replyTo: d.email,
@@ -96,7 +96,7 @@ export async function POST(req: NextRequest) {
       );
       return json(503, {
         error: "not_configured",
-        message: "Our proposal service is temporarily unavailable. Please try again later.",
+        message: "Our enquiry service is temporarily unavailable. Please try again later.",
       });
     }
     console.error("[proposal] Failed to send proposal email", err);

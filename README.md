@@ -1,93 +1,106 @@
-# Blackroid - Website
+# Blackroid
 
-Marketing and lead-generation website for **Blackroid**, a South African technology consulting and software engineering company.
+## Authoritative business context
 
-Built with Next.js 16 (App Router), TypeScript, Tailwind CSS v4, Motion for React and Lucide icons. Ready to deploy on Vercel.
+This README is the source of truth for Blackroid's positioning, updated 5 December 2026. Proposed services and commercial assumptions are subject to customer discovery, not evidence of established delivery.
 
-## Getting started
+### Overview and positioning
 
-```bash
-npm install
-cp .env.example .env.local   # then fill in the values
-npm run dev                  # http://localhost:3000
-```
+Blackroid is an AI-native insurance operations company based in Johannesburg, South Africa. It is developing a managed operations model that combines intelligent infrastructure, specialist expertise and dedicated outsourced operational teams.
 
-| Script              | Purpose                        |
-| ------------------- | ------------------------------ |
-| `npm run dev`       | Development server             |
-| `npm run build`     | Production build               |
-| `npm run start`     | Serve the production build     |
-| `npm run lint`      | ESLint (Next.js + React rules) |
-| `npm run typecheck` | TypeScript, no emit            |
-| `npm run format`    | Prettier                       |
+**Making insurance simpler for everyone.**
 
-## Environment variables
+Blackroid aims to help insurers reduce operational costs, improve efficiency and deliver better customer experiences by taking responsibility for agreed workloads. These are intended outcomes, not verified results. The offering is managed insurance operations, not standalone software, AI consulting, technology implementation or engineering outsourcing.
 
-See [`.env.example`](.env.example) for the full list.
+### Mission and vision
 
-| Variable                                                                       | Required        | Notes                                                                                                                                                                                |
-| ------------------------------------------------------------------------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `NEXT_PUBLIC_SITE_URL`                                                         | Yes (prod)      | Canonical URL used in metadata, sitemap, Open Graph, structured data.                                                                                                                |
-| `CONTACT_TO_EMAIL`                                                             | No              | Enquiry destination. Defaults to `info@blackroid.com`.                                                                                                                               |
-| `CONTACT_FROM_EMAIL`                                                           | Yes (for email) | Sender address on a domain verified with your provider.                                                                                                                              |
-| `RESEND_API_KEY`                                                               | One of these    | Uses [Resend](https://resend.com) when set.                                                                                                                                          |
-| `SMTP_HOST` / `SMTP_PORT` / `SMTP_USER` / `SMTP_PASSWORD` / `SMTP_SECURE`      | One of these    | Any SMTP provider, used when no Resend key is set.                                                                                                                                   |
-| `NEXT_PUBLIC_CONTACT_EMAIL`                                                    | No              | Public address shown on the site. Defaults to `info@blackroid.com`.                                                                                                                  |
-| `NEXT_PUBLIC_CLIENT_PORTAL_URL`                                                | No              | Address of the client portal (for example `https://portal.blackroid.com`). When set, Login links and `/login` go straight to it. Until then `/login` is a standalone sign-in screen. |
-| `NEXT_PUBLIC_LINKEDIN_URL` / `NEXT_PUBLIC_INSTAGRAM_URL` / `NEXT_PUBLIC_X_URL` | No              | Profile addresses for the top-bar icons. WhatsApp uses the phone number; unset icons link to `#`.                                                                                    |
+Mission: simplify insurance operations through intelligent infrastructure and specialist human expertise.
 
-If email delivery is not configured, the contact API responds with `503` and the form shows a clear "temporarily unavailable" message - it never pretends a submission succeeded.
+Vision: insurance operations that are easier to run and easier for policyholders to navigate, with clear accountability and appropriate human oversight.
 
-## Contact workflow
+### Target market and customer profiles
 
-`POST /api/contact` (`src/app/api/contact/route.ts`):
+The initial focus is South African insurers. Discovery should test the needs of claims leaders, chief operating officers, operations managers and customer service leaders. Risk, compliance, procurement, information security and technology stakeholders are likely participants in evaluating a future engagement. These profiles are hypotheses to validate, not existing customers.
 
-- **Validation** - shared Zod schema (`src/lib/contact-schema.ts`) on both client and server.
-- **Spam protection** - hidden honeypot field plus a minimum fill-time check; caught submissions are discarded silently.
-- **Rate limiting** - 5 submissions per IP per 10 minutes (`src/lib/rate-limit.ts`). This is in-memory and per serverless instance; for a strict global limit, back it with Vercel KV / Upstash Redis.
-- **Origin check** - cross-site POSTs are rejected.
-- **Delivery** - Resend or SMTP (`src/lib/mail.ts`); user input is HTML-escaped and the enquirer's address is set as `Reply-To`.
-- **Failure handling** - `422` validation, `429` rate limit, `502` provider failure, `503` not configured, each surfaced to the user.
+### Proposed services
 
-## Content
+All five areas are exploratory:
 
-All copy lives in typed data files so it can be edited without touching layout code:
+1. **Claims administration:** the initial commercial hypothesis. Explore intake, document checks, coordination and status updates under insurer-defined authority.
+2. **Outsourced insurance operations teams:** dedicated people responsible for agreed workloads, supervision and quality, rather than technical recruitment.
+3. **Document processing and verification:** explore capture, completeness checks and exception routing.
+4. **Policy administration support:** explore record maintenance, update preparation and administrative follow-up.
+5. **Customer communication and operational support:** explore approved updates, request handling and escalation.
 
-- `src/lib/services.ts` - the six services (also drives `/services/[slug]` pages, footer, form options).
-- `src/lib/industries.ts` - industry challenges and illustrative solutions.
-- `src/lib/process.ts` - the four-stage engagement model.
-- `src/lib/case-studies.ts` - **empty by design.** Add only verified, client-approved case studies; when present, the homepage "Selected Work" section lists them automatically. Until then it shows a problem-led, services-to-contact section.
-- `src/lib/clients.ts` - client names shown on the homepage. Add each client's `feedback` (their own approved quote, the person's name and role) and a testimonial card appears automatically.
-- `src/lib/site.ts` - brand name, legal name, navigation.
+Do not imply that services are ready, staffed, authorised or already delivering results. Claims decisions, approval limits and delegated authority would need explicit agreement. No regulatory approval or certification is claimed.
 
-## Search visibility & content protection
+### Discovery and validation status
 
-**Discoverability**
+Blackroid is conducting customer discovery to understand demand, operational bottlenecks and outsourcing opportunities. Claims administration is the starting hypothesis, not a confirmed launch offering.
 
-- `sitemap.xml`, `robots.txt`, Open Graph image and `/llms.txt` (a plain summary for AI assistants) are generated automatically.
-- Structured data (schema.org `ProfessionalService`, `WebSite`, `Service`, `FAQPage`, breadcrumbs) is on every relevant page.
-- **Set `NEXT_PUBLIC_SITE_URL`** to the live domain, or every canonical URL, sitemap entry and llms.txt link will point at localhost.
-- After launch: verify the domain in Google Search Console and Bing Webmaster Tools (`GOOGLE_SITE_VERIFICATION`, `BING_SITE_VERIFICATION`) and submit `/sitemap.xml`.
+Validate workload volumes, cost and turnaround baselines, exception rates, customer pain points, willingness to outsource, decision authority, data requirements, specialist staffing, controls and willingness to pay. Before delivery commitments, establish readiness, lawful data handling, access arrangements, oversight, commercial terms and success measures. No validated performance metrics, approved testimonials or signed client results are supplied here.
 
-**Protection** (`src/app/robots.ts`, `next.config.ts`, `public/.well-known/tdmrep.json`)
+### Commercial and revenue model
 
-- AI _training_ crawlers (GPTBot, ClaudeBot, CCBot, Bytespider, Meta, Cohere, …) are disallowed.
-- Search engines and AI _assistants_ that answer users and link back (Google, Bing, ChatGPT search, Claude search, Perplexity) are allowed, so the site can be found and recommended. `Google-Extended` is allowed because it powers Gemini's cited answers; move it to the blocked list if you'd rather opt out of Gemini entirely.
-- Text-and-data-mining rights are reserved via the W3C TDMRep header, meta tag and `.well-known/tdmrep.json`.
-- No source maps are shipped to browsers.
+The intended model is a managed service with responsibility for defined workloads and agreed outcomes. Pricing is unvalidated. Discovery may test recurring fees for a defined scope, volume-based pricing, or a combination with separately scoped setup work. These are internal hypotheses, not published prices or existing revenue streams. Avoid guaranteed savings, fixed turnaround promises and outcome-based fees until feasibility, measurement and contract terms are established.
 
-**Limits - read this.** A public website must send its HTML, CSS and text to every visitor, so it cannot be made uncopyable; robots.txt and TDMRep are honoured by reputable operators, not enforced. For stronger protection: keep this repository **private**, turn on Vercel's Firewall / Bot Protection to rate-limit and challenge scrapers, and rely on the copyright notice for legal recourse.
+### Customer acquisition journey
 
-## Before going live
+Visitors can understand proposed services and the process before submitting an enquiry. The homepage and contact page accept a short description, company, work email, name, optional phone and workload area. No meeting booking, budget commitment or account is required.
 
-- [ ] **Privacy policy** (`/privacy`) is marked **draft**. Have it reviewed by a legal adviser and complete every highlighted "To be confirmed" item (registration number, Information Officer, address, providers, retention period, PAIA manual). Then remove the draft banner.
-- [ ] Confirm the legal entity name in `src/lib/site.ts` (`legalName`, currently `Blackroid (Pty) Ltd`).
-- [ ] Set `NEXT_PUBLIC_SITE_URL` and email variables in Vercel → Project → Settings → Environment Variables.
-- [ ] Verify the sender domain with your email provider and send a test enquiry.
-- [ ] Optionally replace the Unsplash photography (free licence, served via `next/image`) with Blackroid's own imagery.
+Enquiries are reviewed for discovery fit. Follow-up, assessment and a potential controlled start depend on validation. Ask only for high-level information in the public form, never claims files, policyholder records, identity documents or health information.
 
-## Deploying to Vercel
+### Olyxee and Orgni
 
-1. Push this folder to a Git repository and import it in Vercel (framework preset: Next.js; no extra config needed).
-2. Add the environment variables above.
-3. Deploy. `sitemap.xml`, `robots.txt`, the Open Graph image and the favicon are generated automatically.
+Olyxee is a separate research and intelligent computing infrastructure company. It develops the underlying infrastructure through Orgni. Blackroid focuses on commercial service delivery and intends to combine this infrastructure with specialist expertise and outsourced teams. This relationship does not establish deployment readiness, certification, a client engagement or wider corporate ownership.
+
+### Brand and communication
+
+Retain the logo, corporate blue palette, typography and established photographic style. Use professional imagery, whitespace, concise headings and short descriptions people can browse. The services page retains four photographs in two paired compositions.
+
+Preserve the existing landing-page sections, animations, imagery and original hero heading. Add within that design instead of replacing sections. No subheadings or eyebrow labels. Keep reading to a minimum, with short lines rather than explanatory paragraphs.
+
+Use clear, confident, human language. Describe workloads, intended outcomes, human oversight and client control. Distinguish current discovery from future delivery. Avoid em dashes, generic AI imagery, excessive animation, repeated cards, unsupported superlatives and IT consultancy language. Never invent testimonials, partnerships, certifications, approvals or metrics. Keep proposed status visible in service pages, metadata and acquisition copy.
+
+## Technical architecture
+
+Next.js App Router with React, TypeScript and Tailwind CSS. Installed versions and the lockfile are authoritative.
+
+- `/`: commercial overview and enquiry form.
+- `/services` and `/services/[slug]`: five proposed service areas.
+- `/about`, `/leadership`, `/careers`: company information.
+- `/contact` and `/contact/thanks`: acquisition and confirmation.
+- `/privacy`, `/security`, `/legal`: policy draft, proposed controls and company information.
+
+Business copy lives in `src/lib/site.ts`, `services.ts`, `process.ts` and route files. Shared navigation, footer, form and page hero live in `src/components`. SEO includes route metadata, Organization JSON-LD, Open Graph image, sitemap, robots and `/llms.txt`. Proposed services are not published as an established OfferCatalog.
+
+`POST /api/contact` validates with Zod and sends through Resend or SMTP. It retains origin checks, honeypot, fill-time protection and process-local rate limiting. The latter is not distributed abuse prevention. No database or authentication system is added. The external client portal handles its own authentication; `/login` redirects there.
+
+Legacy technology service URLs redirect to current pages. Existing customer stories and their landing-page section remain available as prior work, not proof of the proposed insurance services. The old proposal API and its data contract remain for compatibility, but the website no longer promotes the engineering proposal journey. Its email is labelled a legacy enquiry.
+
+### Local setup
+
+1. Install Node.js compatible with the installed Next.js package.
+2. Run `npm ci`.
+3. Copy `.env.example` to `.env.local` and fill the variables needed locally.
+4. Run `npm run dev`, then open http://localhost:3000.
+5. Run `npm run lint`, `npm run typecheck`, `npm test` and `npm run build` before release.
+6. Use `npm start` to serve a successful production build.
+
+Read the relevant installed Next.js guides in `node_modules/next/dist/docs/` before framework changes.
+
+### Environment and email
+
+`NEXT_PUBLIC_SITE_URL` determines canonical URLs. Production defaults to https://blackroid.com; local development defaults to localhost:3000. Set the appropriate value per environment.
+
+`NEXT_PUBLIC_CONTACT_EMAIL` defaults to info@blackroid.com. `NEXT_PUBLIC_CLIENT_PORTAL_URL` defaults to https://portal.blackroid.com. Optional social URLs and search verification tokens are listed in `.env.example`.
+
+Email requires `CONTACT_FROM_EMAIL` plus either `RESEND_API_KEY` or `SMTP_HOST` with relevant SMTP credentials. Resend takes precedence. `CONTACT_TO_EMAIL` defaults to info@blackroid.com. Keep credentials out of version control. Missing configuration returns an error, not simulated success. Tests mock delivery and send no real email.
+
+The public form does not save enquiry drafts in localStorage. Browser storage remembers the privacy notice and the submitter's first name for the thank-you page. No analytics or advertising scripts are configured in the application.
+
+### Release considerations
+
+The privacy policy remains a labelled draft. Confirm registered details, Information Officer, retention period, provider locations, contractual safeguards and PAIA information before treating it as final. Security copy describes controls to agree, not certifications achieved.
+
+Confirm mail delivery in the target environment with an authorised test, verify the external portal URL, and review company/team details. Validate services and pricing before making delivery claims. See `docs/positioning-audit.md` for audit and verification scope.
